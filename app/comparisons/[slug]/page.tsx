@@ -400,6 +400,119 @@ const CONTENUS: Record<string, Contenu> = {
       { href: "/guides", label: "All beauty guides" },
     ],
   },
+  "concealer-vs-corrector-dry-skin": {
+    intro: [
+      "They are sold side by side and they do not do the same job. A corrector neutralizes a colour: it is the peach, apricot or green tone that cancels a blue circle or a red patch. A concealer matches the skin and covers what is left. Using one where the other belongs is the usual reason a base looks grey, chalky or simply does not hide anything.",
+      "On dry skin the order and the texture matter as much as the shade. Cream formulas, thin layers, and a tap rather than a drag. Below: what each product does, the order that holds until the evening, and the cases no product can fix.",
+    ],
+    verdict:
+      "Corrector first, in a thin layer, only on the colour you want to cancel. Concealer second, only where coverage is still missing. On dry skin, start with a cream base, apply with a damp sponge or a fingertip, and keep powder off the areas that flake. If the shadow under the eye comes from a hollow rather than from colour, no corrector or concealer removes it: that is a light and structure question, not a pigment question.",
+    libelleA: "Corrector",
+    libelleB: "Concealer",
+    tableau: [
+      { critere: "Main role", a: "Neutralizes a colour", b: "Covers and evens the skin tone" },
+      { critere: "Shade logic", a: "Opposite of the colour to cancel (peach for blue, green for redness)", b: "Close to your skin tone" },
+      { critere: "Coverage", a: "Sheer to medium, concentrated on one zone", b: "Light to full, depending on the formula" },
+      { critere: "Where it goes", a: "Only on the area that needs neutralising", b: "Under the eyes, on spots, anywhere coverage is needed" },
+      { critere: "Order", a: "First", b: "Second, and only if needed" },
+      { critere: "Texture on dry skin", a: "Cream, thin, tapped in", b: "Cream or fluid; avoid matte, powdery finishes" },
+      { critere: "Quantity", a: "A pinhead per area", b: "A small dot per zone, built in layers" },
+      { critere: "If you skip it", a: "The concealer has to cover a colour it was not made for", b: "The colour stays visible under a transparent layer" },
+      { critere: "Usual mistake", a: "Applying it over the whole face", b: "Applying too much, then powdering dry skin" },
+    ],
+    sections: [
+      {
+        h2: "What a corrector actually does",
+        p: [
+          "Colour correction is basic colour theory applied to skin. Blue and purple under-eye circles are cancelled by a warm peach or apricot tone. Redness, around the nose or on a healing spot, is cancelled by a green tone. The corrector does not hide the area: it removes the colour that makes the area visible.",
+          "That is why a corrector looks wrong when it is applied like a concealer. In a thick layer over the whole under-eye area, a peach tone reads orange on fair skin. It is meant to be a small amount, on the colour only.",
+        ],
+      },
+      {
+        h2: "What a concealer actually does",
+        p: [
+          "A concealer is a skin-tone product with more pigment than a foundation. Its job is to even out what is still visible after correction: a small spot, a visible vessel, a shadow at the inner corner. The shade should sit close to the skin, one half-tone lighter at most under the eye.",
+          "A concealer can hide a slight colour difference on its own. It cannot cancel a strong blue or purple circle without turning grey, because grey is what a skin-tone pigment does over blue.",
+        ],
+      },
+      {
+        h2: "The order that holds on dry skin",
+        ol: [
+          "Cleanse, then apply your cream while the skin is still slightly damp.",
+          "Let it set for a minute: a concealer applied on a wet cream slides.",
+          "Tap a pinhead of corrector only on the colour, with a fingertip or a damp sponge.",
+          "Add concealer only where coverage is still missing, in small dots, and tap again.",
+          "Leave the flaky areas unpowdered. Powder is what makes dry skin look drier by mid-afternoon.",
+        ],
+      },
+      {
+        h2: "Why it creases by noon",
+        ul: [
+          "Too much product: a thick layer moves with the skin and folds.",
+          "Dragging instead of tapping: the product sits in the fine lines instead of on the surface.",
+          "A matte, powdery formula on skin that lacks water: it grabs the flakes.",
+          "Powder on top of cream on a dry under-eye: it dries the area further.",
+        ],
+        p: [
+          "The fix is rarely a new product. It is less product, a damp sponge, and a cream base underneath.",
+        ],
+      },
+      {
+        h2: "The shade question",
+        p: [
+          "For the concealer, start from your skin tone. The Age Rewind concealer linked on this page is sold here in shade 110, which is a fair tone: check the shade chart on the listing before buying, because a screenshot or a swatch photo is not a reliable match.",
+          "For the corrector, the shade depends on the colour of the circle, not on the skin tone. Peach for blue and purple, green for redness, and a lighter peach for very fair skin. If you cannot tell the colour of your circles, look at them in daylight, not in a bathroom mirror.",
+        ],
+      },
+      {
+        h2: "What no product fixes",
+        ul: [
+          "A shadow caused by a hollow under the eye: it is structure, not pigment. Only light and, if it matters to you, a professional opinion change it.",
+          "Dark circles linked to lack of sleep, allergies or anaemia: a cosmetic product covers, it does not treat.",
+          "A reaction, a sting or a flare-up: stop the product and ask a healthcare professional.",
+        ],
+      },
+      {
+        h2: "How this page was built",
+        p: [
+          "No test, no lab result, no invented trial. The product facts quoted here come from the retailer listing checked in October 2026: a sponge-tip applicator, a multi-use claim (conceal, contour, correct), a crease-resistant claim, up to 12 hours of wear as claimed by the brand, and shade 110 sold on that page. Those are claims, not measured results. No price is shown here: check it at the retailer.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Do I need both a corrector and a concealer?",
+        a: "No. If your circles are light, a concealer alone is enough. A corrector becomes useful when the colour is strong enough that a skin-tone concealer turns grey over it.",
+      },
+      {
+        q: "Which one goes first?",
+        a: "Corrector first, on the colour only, then concealer where coverage is still missing. The reverse order means covering a colour with a product that cannot cancel it.",
+      },
+      {
+        q: "Can I use a peach corrector on dark circles?",
+        a: "Peach and apricot are the usual choice for blue and purple circles. On deeper skin tones, a more saturated orange or red-toned corrector is often a better match. Test on the area itself, in daylight.",
+      },
+      {
+        q: "Why does my concealer crease on dry skin?",
+        a: "Usually too much product, a matte formula, or powder on top. Use less, tap with a damp sponge, and keep powder off the under-eye if the skin flakes.",
+      },
+      {
+        q: "Does the sponge tip apply it correctly?",
+        a: "It is practical and it deposits a small amount, which is what you want. Wipe the tip after use, and tap the product in with a finger or a separate sponge for a smoother finish.",
+      },
+      {
+        q: "Can a concealer hide a shadow under the eye?",
+        a: "It can soften a colour difference. It cannot remove a shadow caused by a hollow: that is a structure question, and no pigment fixes it.",
+      },
+    ],
+    liens: [
+      { href: "/guides/beginner-makeup-routine-5-steps", label: "Beginner makeup routine: 5 steps, 10 minutes" },
+      { href: "/comparisons/best-foundation-for-dry-skin", label: "Foundation stick vs cream base on dry skin" },
+      { href: "/product/age-rewind-eraser-concealer", label: "Maybelline Instant Age Rewind Eraser Concealer" },
+      { href: "/product/ceramide-moisturizing-cream", label: "CeraVe Moisturizing Cream, 19 oz tub" },
+      { href: "/product/real-techniques-miracle-complexion-sponge", label: "Real Techniques Miracle Complexion Sponge" },
+    ],
+  },
 };
 
 export default function ComparisonDetail({ params }: { params: { slug: string } }) {

@@ -82,6 +82,17 @@ export const COMPARATIFS: Guide[] = [
     lectureMin: 7,
     produitsLies: ["naturium-glow-getter-multi-oil-body-wash"],
   },
+  {
+    slug: "concealer-vs-corrector-dry-skin",
+    type: "comparison",
+    titre: "Corrector vs Concealer: What Dry Skin Actually Needs",
+    description: "A corrector neutralizes a colour, a concealer covers. The order, the texture that does not crease by noon, and the shade question, without promising a result no product can give.",
+    image: "/images/guides/concealer-vs-corrector-dry-skin.jpg",
+    imageAlt: "Two swatches of cream on a pale stone surface, one peach and one beige",
+    majLe: "2026-12-06",
+    lectureMin: 6,
+    produitsLies: ["age-rewind-eraser-concealer", "real-techniques-miracle-complexion-sponge", "ceramide-moisturizing-cream"],
+  },
 ];
 
 export const GUIDES: Guide[] = [
