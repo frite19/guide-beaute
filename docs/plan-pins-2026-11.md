@@ -199,42 +199,55 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 19/11 | makeup | `comparisons/best-foundation-for-dry-skin` | **jamais pinnée** — la teinte qui ne marque pas les squames |
 | 20/11 | skincare | `guides/how-to-choose-vitamin-c-serum` | **jamais pinnée** — le % et le flacon |
 | 21/11 | cheveux | `product/revlon-one-step-dryer-volumizer` | à quoi servent les 3 chaleurs / 2 vitesses |
-| 22/11 | corps | `product/raw-shea-butter-16oz` | beurre solide, pas une huile : comment l'utiliser |
+| 22/11 | corps | `product/raw-shea-butter-16oz` | **P39** — beurre solide, pas une huile : comment l'utiliser · ✅ **publié 17 h 38** (16:38:44 GMT) |
+| 22/11 (2e pin) | corps | `product/neutrogena-body-oil-light-sesame` | **P40** — l'ingrédient n° 1 n'est pas le sésame · programmé 20 h |
+| 22/11 (3e pin) | corps | `product/bio-oil-skincare-oil-4-2oz` | **P41** — deux fois par jour, trois mois · programmé 2 h (soit 23/11 à 2 h) |
 
 ### Semaine 23 → 29/11
 
 | Date | Tableau | Destination | Angle |
 |---|---|---|---|
-| 23/11 | cheveux | `guides/alternatives-to-viral-heated-brush` | 2 alternatives, et pour qui chacune |
-| 24/11 | skincare | `product/ceramide-moisturizing-cream` | céramides : ce que ça remplace, ce que ça ne remplace pas |
-| 25/11 | cheveux | `comparisons/best-hot-air-brush-2026` | cheveux fins, la version « une passe » |
-| 26/11 | makeup | `product/ilia-multi-stick-cheek-lip` | **jamais pinnée** |
-| 27/11 | cheveux | `product/revlon-one-step-dryer-volumizer` | la limite des 1100 W, sans détour |
-| 28/11 | corps | `comparisons/shea-butter-vs-body-oil` | lequel pour quel type de sécheresse |
-| 29/11 | skincare | `product/micellar-makeup-remover-wipes` | démaquillant waterproof en un geste |
+| 23/11 | cheveux | `guides/alternatives-to-viral-heated-brush` | **P43** — 2 alternatives, et pour qui chacune · programmé 20 h |
+| 23/11 (2e pin) | cheveux | `product/moroccanoil-treatment-original` | **P42** — une huile de soin, pas un flacon d'huile d'argan · ✅ publié 17 h 39 (16:39:32 GMT) |
+| 23/11 (3e pin) | cheveux | `product/olaplex-no7-bonding-oil` | **P44** — 2 à 3 gouttes, et pourquoi les % de la marque sont à lire de près · ✅ **en ligne** (créé 24/11 00:08 UTC) |
+| 24/11 | skincare | `product/ceramide-moisturizing-cream` | **P45** — céramides : ce que ça remplace, ce que ça ne remplace pas · ✅ publié 19 h 34 |
+| 24/11 (2e pin) | makeup | `product/ilia-multi-stick-cheek-lip` | **P46** — crème, pas poudre : la texture pour peau sèche · ✅ publié 22 h 04 (21:04 GMT) |
+| 24/11 (3e pin) | skincare | `guides/beginner-glow-routine` | **P47** — 4 étapes, 5 minutes · ✅ publié 25/11 à 1 h 03 (00:03 GMT) |
+| 25/11 | cheveux | `product/olaplex-no7-bonding-oil` | **P44** — 2 à 3 gouttes · ✅ en ligne : https://www.pinterest.com/pin/1115133557773966758/ |
+| 25/11 (2e pin) | cheveux | `product/oribe-swept-up-volume-powder` | **P48** — poudre de racines, sans séchoir · ✅ publié 17 h 43 (16:43:34 GMT) |
+| 26/11 | corps | `guides/dry-body-oil-vs-body-lotion` | **P49** — d'où vient le mot « dry » · la page à 1 227 impressions · ✅ publié 26/11 à 18 h 20 (17:20 GMT) |
+| 26/11 (2e pin) | makeup | `comparisons/best-foundation-for-dry-skin` | **P50** — un stick mat ne donne pas de glow · ✅ publié 26/11 à 23 h 03 (22:03 GMT) |
+| 26/11 (3e pin) | skincare | `guides/how-to-choose-vitamin-c-serum` | **P51** — les 5 contrôles avant d'acheter · ✅ publié 27/11 à 2 h 06 (01:06 GMT) |
+| 27/11 | cheveux | `product/revlon-one-step-dryer-volumizer` | **P52** — 1100 W est la vraie limite · ✅ publié 27/11 à 15 h 04 (14:04 GMT) |
+| 27/11 (2e pin) | corps | `comparisons/shea-butter-vs-body-oil` | **P53** — reporté : image avec spatule refusée, puis générateur en quota (20 h et 2 h non publiés) |
+| 28/11 | corps | `comparisons/shea-butter-vs-body-oil` | **P53** — les 3 cas où le karité est le mauvais choix · ✅ publié 28/11 à 13 h 38 (12:38 GMT) |
+| 29/11 | corps | `guides/body-oil-before-or-after-lotion` | **P54** — lotion d'abord, huile ensuite · ✅ publié 29/11 à 2 h 02 (01:02 GMT) — programmé pour 20 h, sorti à 2 h |
+| 28/11 | skincare | `product/micellar-makeup-remover-wipes` | **P55** — une lingette, le maquillage waterproof part · ✅ publié 28/11 à 17 h 01 (16:01 GMT) — programmé pour 2 h, sorti à 17 h |
 
 ### Semaine 30/11 → 06/12
 
 | Date | Tableau | Destination | Angle |
 |---|---|---|---|
-| 30/11 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | le duel, version « je n'en garde qu'un » |
-| 01/12 | skincare | `product/medicube-pdrn-pink-collagen-toner-pads` | « 99 % PDRN » : ce que ça veut dire |
-| 02/12 | cheveux | `guides/hair-oil-vs-body-oil` | l'huile capillaire sur le corps : ce qui diffère |
-| 03/12 | makeup | `product/volume-length-mascara` | volume lavable à l'eau |
-| 04/12 | cheveux | `guides/alternatives-to-viral-heated-brush` | la brosse virale n'est pas mauvaise, elle a des conditions |
-| 05/12 | corps | `guides/fragrance-free-body-oil-sensitive-skin` | sans parfum ≠ sans odeur |
-| 06/12 | skincare | `guides/beginner-glow-routine` | 4 étapes, 5 minutes |
+| 30/11 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | **P56** — garder un seul outil : brosse ou séchoir · ✅ publié 30/11 à 17 h 50 (16:50 GMT) |
+| 30/11 (2e pin) | skincare | `product/medicube-pdrn-pink-collagen-toner-pads` | **P57** — « 99 % PDRN » n'est pas un dosage · ✅ publié 30/11 à 22 h 06 (21:06 GMT) |
+| 01/12 | cheveux | `guides/hair-oil-vs-body-oil` | **P58** — une seule bouteille pour les cheveux et le corps ? · ✅ publié 01/12 à 17 h 22 (16:22 GMT) |
+| 01/12 (2e pin) | makeup | `guides/lashes-fall-flat-by-noon` | **P59** — boucler d'abord, mascara ensuite · ✅ publié 01/12 à 22 h 04 (21:04 GMT) |
+| 02/12 | corps | `comparisons/oil-body-wash-vs-body-wash` | **P60** — le test des 3 secondes sur la liste d'ingrédients · ✅ publié 02/12 à 17 h 27 (16:27 GMT) |
+| 03/12 | makeup | `product/volume-length-mascara` | **P61** — volume lavable à l'eau, et la limite du transfert · ✅ publié 03/12 à 17 h 28 (16:28 GMT) |
+| 04/12 | cheveux | `guides/alternatives-to-viral-heated-brush` | **P62** — 1100 W ne suffit pas sur cheveux très épais ou détrempés · ✅ publié 04/12 à 16 h 06 (15:06 GMT) |
+| 05/12 | corps | `guides/fragrance-free-body-oil-sensitive-skin` | **P63** — sans parfum ≠ sans odeur : les trois labels · ✅ publié 05/12 à 18 h 02 (17:02 GMT) |
+| 06/12 | skincare | `guides/beginner-glow-routine` | **P64** — sérum puis SPF : l'étape que les débutants sautent · ✅ publié 06/12 à 17 h 13 (16:13 GMT) |
 
 ### Semaine 07 → 13/12
 
 | Date | Tableau | Destination | Angle |
 |---|---|---|---|
-| 07/12 | cheveux | `comparisons/best-hot-air-brush-2026` | cheveux bouclés |
-| 08/12 | skincare | `product/truskin-vitamin-c-duo` | sérum + hydratant en un |
-| 09/12 | cheveux | `product/revlon-compact-hair-dryer-1875w` | le séchoir de voyage, sans accessoire |
-| 10/12 | makeup | `product/age-rewind-eraser-concealer` | teinte 110, correcteur multi-usage |
-| 11/12 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | temps de séchage réel |
-| 12/12 | corps | `comparisons/oil-body-wash-vs-body-wash` | qui doit changer, qui ne doit pas |
+| 07/12 | cheveux | `comparisons/best-hot-air-brush-2026` | **P65** — un passage, du volume : cheveux fins à normaux · ✅ publié 07/12 à 18 h 03 (17:03 GMT) |
+| 08/12 | skincare | `product/truskin-vitamin-c-duo` | **P66** — sérum puis hydratant, vendus ensemble · ✅ publié 08/12 à 18 h 25 (17:25 GMT) |
+| 09/12 | cheveux | `product/revlon-compact-hair-dryer-1875w` | **P67** — 1875 W qui tient dans un sac · ✅ publié 09/12 à 17 h 10 (16:10 GMT) |
+| 10/12 | makeup | `product/age-rewind-eraser-concealer` | **P68** — un tube, trois gestes, teinte 110 · ✅ publié 10/12 à 18 h 34 (17:34 GMT) |
+| 11/12 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | **P69** — un passage ou six minutes : le temps réel par type de cheveux · à programmer 11/12 à 20 h |
+| 12/12 | corps | `comparisons/shea-butter-vs-body-oil` | ni l'huile ni le beurre n'ajoutent de l'eau : la séquence qui marche |
 | 13/12 | skincare | `product/cetaphil-daily-cleanser-lotion` | le duo 16 oz |
 
 **10/12 = relevé n°4.** Ce jour-là, publier quand même : le relevé se fait dans la journée.
@@ -277,6 +290,34 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 
 ---
 
+## Tableau `Hair Oil` — créé le 23/11/2026
+
+Cinquième tableau, décidé le 23/11 : les huiles cheveux étaient rangées dans
+`Hot Air Brush and Hair Styling Ideas` (un tableau d'outils). Les huiles font une grande partie
+des clics sortants du compte, leur place est dans un tableau qui porte la requête exacte.
+
+- **Nom :** `Hair Oil` (rien de plus : c'est la requête tapée telle quelle).
+- **Description :** non posée — le champ n'a pas été trouvé dans l'interface le 23/11.
+  À retenter plus tard ; le nom du tableau suffit en attendant.
+  Texte prévu : `Hair oils explained: argan oil, bonding oils and finishing oils — what they really contain, how many drops to use, and which hair type each one is marketed for. Honest notes, no miracle claims.`
+- **Plafond :** cinq tableaux maximum. Pas de sixième avant que `Hair Oil` tourne.
+
+Pins à y déplacer, un par jour, **sans toucher au titre, à la description, au lien ni à l'image** :
+
+**⏸ Migration suspendue le 23/11/2026** — le chemin vers les tableaux n'a pas été trouvé dans
+l'interface (menu Business, pas d'entrée « profil »). Aucune urgence : les pins restent où ils
+sont, ils ne perdent rien. À reprendre un autre jour, calmement, ou jamais.
+
+1. P38 OGX Argan Oil (21/11)
+2. pin « huile capillaire vs huile corporelle » (17/11)
+3. P42 Moroccanoil (23/11)
+4. P44 Olaplex No.7 (24/11)
+
+`Hot Air Brush and Hair Styling Ideas` garde les outils et les gestes (brosse chauffante, séchoir).
+Jamais un même pin dans deux tableaux.
+
+---
+
 ## Règle du 21/11/2026 — tag produit : OUI, via le filtre Amazon
 
 **Correction le même jour.** La première version de cette règle disait « zéro tag produit ». C'était
@@ -296,3 +337,86 @@ Règles définitives :
 
 Ce qui reste inutile et coûte du temps : coller un lien `amz.to` dans Pinterest, ou taguer un
 produit que le pin ne montre pas.
+
+---
+
+## Leçon de l'export du 25/11/2026 (21/10 → 20/11)
+
+Détail complet : `docs/analytics-2026-11-25.md`. Les trois chiffres à retenir :
+
+- **3 926 impressions · 40 pin clicks · 5 clics sortants** sur 31 jours.
+- **72 % du reach vient du tableau corps**, et **48 % du compte tient sur deux pins** de comparaison
+  « huile vs lotion ».
+- Le tableau cheveux fait **464 impressions et 0 clic sortant** : ce n'est pas le moteur de trafic
+  sur cette période, contrairement à ce qu'on croyait.
+
+Conséquence sur le calendrier : une page de comparaison corps par semaine, deux pins cheveux par
+semaine. Les cheveux restent la priorité **commission** (Luxury Beauty 10 %), pas la priorité reach.
+
+---
+
+## Règle du 26/11/2026 — une photo, un seul pin
+
+Farid a repéré que le visuel de P50 était déjà celui de P47 (même série Pexels, cadrage voisin).
+Interdit désormais : **deux pins ne peuvent pas utiliser la même photo, ni deux photos de la même
+série**. Avant de construire un visuel, vérifier dans `docs/contenus-a-valider/visuels/sources/`
+qu'aucun `pex-<id>.jpg` identique n'existe, et que l'ID Pexels n'est pas déjà utilisé.
+Deux pins qui montrent la même image se lisent comme du remplissage, et Pinterest rapproche les pins
+semblables — donc on se pénalise deux fois.
+
+---
+
+## Règle du 26/11/2026 — visuels : génération autorisée (demande de Farid)
+
+La règle « Pexels uniquement, jamais de génération IA » est **levée sur demande de Farid** le 26/11.
+Les visuels de pin peuvent désormais être **générés**, avec les mêmes exigences qu'avant :
+
+- anatomie correcte, **mains crédibles** (compter les doigts avant de valider) ;
+- **aucun logo, aucun texte, aucune marque** dans l'image ;
+- peau avec une vraie texture (pores, ridules), pas de peau plastique ;
+- le bandeau crème et le titre restent composés par ffmpeg, jamais par le modèle d'image —
+  les polices et l'orthographe doivent rester exactes.
+
+Si une image générée a des doigts faux, un visage déformé ou une texture de plastique, elle est
+**refaite**, pas retouchée. Une image générée ne remplace pas une photo Pexels quand la photo existe
+et convient : la génération sert quand on ne trouve pas la bonne image.
+
+**Outil :** le générateur intégré a renvoyé « Invalid credential » le 26/11 et Pollinations a été retiré
+le 27/11. On génère avec **FLUX.1-schnell via Hugging Face**, en appelant l'API du Space avec le jeton
+`~/.config/opencode/secrets/hf-token` (sans jeton, l'API répond « event: error »).
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File "D:\work-tmp\pins\gen.ps1" `
+  -Prompt "<description en anglais>" -Out "D:\work-tmp\pins\genNN.jpg" -Seed 1234
+```
+Le script télécharge le `.webp` et le convertit en `.jpg`. Les sources sont archivées dans
+`visuels/sources/gen-pXX.jpg`.
+
+**Contrôles avant d'accepter une image générée :** forme du produit identique au listing (ronde vs
+plate), aucun texte ni logo sur l'objet, doigts comptables, peau texturée. Un défaut = on refait.
+
+---
+
+## Banque de références — `visuels/banque/`
+
+Les pins repérés pour plus tard sont classés **par catégorie de tableau**, pas par date :
+
+```
+docs/contenus-a-valider/visuels/banque/
+  makeup/    4 références (teinte 110, swatches sur pierre)
+  skincare/  1 référence (pipette vitamine C)
+  cheveux/   vide
+  corps/     vide
+```
+
+Le fichier `banque/README.md` dit, pour chaque image, **ce qui marche et ce qui est interdit de
+copier** (avant/après, « unretouched », étiquettes lisibles, promesses de résultat). Une référence sert
+de structure, jamais d'image à republier.
+
+---
+
+## Pistes écartées pour l'instant
+
+Voir `docs/pistes-en-reserve.md` : la catégorie **Highlighters** (en hausse de 56 % sur les clics
+sortants) est notée mais **reportée** — décision de Farid le 25/11. Condition d'ouverture écrite
+dans le fichier (une page à 200 visites/mois, ou le jugement du 10/12).

@@ -1127,6 +1127,132 @@ const CONTENUS: Record<string, Contenu> = {
       { href: "/guides/dry-body-oil-vs-body-lotion", label: "Dry body oil vs body lotion: texture and finish" },
     ],
   },
+  "party-makeup-dry-skin": {
+    intro: [
+      "An evening face on dry skin rarely fails at the base. It fails at the powder, two hours later, when the flakes come back through the makeup and the shimmer has found every patch. Buying another foundation does not fix that. The order, the amount and knowing where to stop setting do.",
+      "Below: the sequence for a night out, what changes from a daytime routine, the four products that carry the whole look, how to touch up in a bathroom mirror without adding texture, and how to take it off the same night so the next morning is not worse than before.",
+    ],
+    reponse:
+      "Moisturizer first, on skin that is still slightly damp. Then a cream base in thin layers, concealer only where something needs covering, cream color on cheeks and lips, mascara last. Powder on the T-zone only, never on the cheeks or on the areas that flake. Shimmer on the high points of the face, not all over. At midnight, blot and tap on cream color. Do not add powder.",
+    blocs: [
+      {
+        h2: "The evening order, step by step",
+        ol: [
+          "Cleanse gently and pat dry, without rubbing. A hot shower right before makeup is the worst case: the skin is still losing water when the base goes on.",
+          "Moisturizer, on skin that is still slightly damp. Give it a full minute before the next step, or the base will slide.",
+          "Cream base, in thin layers, only where you want coverage: the centre of the face first, then blend outwards. Two thin passes beat one thick one.",
+          "Concealer, after the base, one dot at a time, pressed with a damp sponge rather than dragged.",
+          "Cream color on the cheeks, then the same stick on the lips. Fingers or a sponge, never a powder brush.",
+          "Curl the lashes and apply mascara. Last, because it is the step that ruins the eyelid if it comes first.",
+        ],
+        p: [
+          "Budget twenty minutes the first time and ten once the order is automatic. Most of the difference is in the waiting, not in the products.",
+        ],
+      },
+      {
+        h2: "What changes compared with a daytime routine",
+        tableau: {
+          entetes: ["Step", "Daytime", "Evening out"],
+          lignes: [
+            ["Base", "One thin layer, or none at all", "Two thin layers, still no thick layer"],
+            ["Concealer", "One dot under each eye", "The same, plus one on a spot if needed"],
+            ["Colour", "Cream blush, one shade", "The same stick on cheeks and lips, a touch stronger"],
+            ["Setting", "T-zone only, or nothing", "T-zone only. More powder is the mistake, not the fix"],
+            ["Eyes", "Mascara, one coat", "Mascara, two thin coats, plus a little on the outer lashes"],
+            ["Shimmer", "None", "High points only: cheekbone, brow bone, centre of the lid"],
+          ],
+        },
+        p: [
+          "Read the table as a list of places to stop, not of things to add. The evening version of a daytime face is not a heavier face; it is the same face with more contrast around the eyes and the lips.",
+        ],
+      },
+      {
+        h2: "The four products that carry the look",
+        p: [
+          "A cream color stick is the single most useful item for a night out on dry skin: it does the cheeks and the lips, so there is one product to carry and one texture to touch up. The ILIA Multi-Stick is built on shea butter and is meant to melt with the warmth of the skin, which is exactly the behaviour dry skin needs; the shade sold here is Tenderly, a soft pink.",
+          "A liquid concealer with a sponge tip, such as the Maybelline Instant Age Rewind, is applied one dot at a time and pressed in, so it covers a shadow without building a layer that creases. A washable volumizing mascara, like the Lash Sensational Sky High, gives the eye the contrast the face is missing, and comes off at night without a fight. A damp blending sponge is the fourth item: it is what turns a cream base into skin instead of a mask.",
+        ],
+      },
+      {
+        h2: "Where to set, and where not to",
+        ul: [
+          "Set the T-zone: the sides of the nose, the centre of the forehead, the chin. That is where shine appears first.",
+          "Do not set the cheeks, the jaw or the area around the mouth. That is where dry skin flakes, and powder is what makes them visible.",
+          "Use a small brush with a light hand, not the puff that comes with the powder. A puff deposits far more product than the skin needs.",
+          "If the skin starts to feel tight during the evening, that is dehydration, not shine. The answer is a sip of water and a touch of cream, not another layer of powder.",
+        ],
+        p: [
+          "On very dry skin, it is entirely reasonable to skip powder altogether and blot once during the evening. A face that shines a little reads as alive; a face that is matte and flaking reads as uncomfortable.",
+        ],
+      },
+      {
+        h2: "The touch-up that adds no texture",
+        ol: [
+          "Blot first, with a tissue or a blotting paper, pressing rather than wiping. Shine is oil on top of the makeup, and powder over oil is what creates the patchy look.",
+          "Tap cream color on the cheeks with a fingertip, over what is left. It revives the colour without adding a layer.",
+          "Reapply lip color, and a thin balm under it if the lips feel dry. Matte lips on dry skin crack by the end of the night.",
+          "Leave the under-eye area alone. Concealer touched up twice in one evening is what creases.",
+        ],
+      },
+      {
+        h2: "Taking it off the same night",
+        p: [
+          "Dry skin that sleeps in makeup is dryer the next morning, and the next base sits worse. Remove it before bed, even at 2 am.",
+          "A micellar wipe takes off the mascara and the base without scrubbing: press it on the closed eye for a few seconds, then wipe downwards, never rub side to side. Follow with the same moisturizer used before the makeup, on damp skin. That single step is what makes the next morning normal.",
+          "If the skin stings when the wipe passes, stop and rinse with lukewarm water. An evening look is not worth a reaction that lasts three days.",
+        ],
+      },
+      {
+        h2: "What no product will do",
+        ul: [
+          "Keep a cream base perfect for twelve hours on very dry skin. No page here promises that, and no product can: the skin keeps losing water all evening.",
+          "Hide peeling skin. Makeup sits on top of flakes and makes them more visible, whatever the formula.",
+          "Replace a moisturizer. A hydrating base helps for a few hours; it does not treat dry skin.",
+          "Fix a reaction. If a product burns or itches, it comes off, and a dermatologist answers the rest.",
+        ],
+      },
+      {
+        h2: "How this page was built",
+        p: [
+          "No test, no lab result, no invented trial. The product details quoted here come from the retailer listings checked in December 2026: a cream color stick built on shea butter, sold in the shade Tenderly; a liquid concealer with a sponge tip, marketed as crease-resistant; a washable volumizing mascara; a two-sponge set usable damp or dry; a fragrance-free ceramide cream in a 19 oz tub; and alcohol-free micellar wipes. The rest is standard makeup practice for dry skin, and it is written to be checked in a mirror, not taken on trust.",
+        ],
+      },
+    ],
+    ctaApresBloc: 2,
+    faq: [
+      {
+        q: "Does party makeup look worse on dry skin?",
+        a: "It can, but the cause is usually the setting step, not the makeup itself. Powder on dry patches is what turns a smooth base into a flaking one by the end of the evening.",
+      },
+      {
+        q: "Should I use a primer before an evening out?",
+        a: "Not necessarily. A moisturizer does most of that job on dry skin. A primer is worth it when you have a specific problem, such as visible pores or a base that slides, and even then it goes on top of the moisturizer, not instead of it.",
+      },
+      {
+        q: "Can I skip powder completely?",
+        a: "Yes, on very dry skin it is often the better choice. Blot once in the evening instead. The face will shine a little, which is not a defect.",
+      },
+      {
+        q: "How long before leaving should I do my makeup?",
+        a: "About twenty minutes, mostly to let the moisturizer sink in. Makeup applied on skin that is still wet from cream tends to slide and separate.",
+      },
+      {
+        q: "Is shimmer bad for dry skin?",
+        a: "Shimmer does not dry the skin, but it catches the light on texture. Keep it on the high points of the face, where the skin is smooth, and away from the areas that flake.",
+      },
+      {
+        q: "What if my skin peels under the makeup?",
+        a: "Take the makeup off rather than adding more on top, moisturize, and let the skin settle. Peeling under makeup is a signal about the skin, not about the coverage.",
+      },
+    ],
+    liens: [
+      { href: "/comparisons/best-foundation-for-dry-skin", label: "Foundation stick vs cream base: what dry skin needs" },
+      { href: "/comparisons/concealer-vs-corrector-dry-skin", label: "Corrector vs concealer: which one, and in what order" },
+      { href: "/guides/lashes-fall-flat-by-noon", label: "Why lashes fall flat by noon, and the order that fixes it" },
+      { href: "/guides/beginner-makeup-routine-5-steps", label: "Beginner makeup routine: 5 steps, 10 minutes" },
+      { href: "/product/ilia-multi-stick-cheek-lip", label: "ILIA Multi-Stick, cheeks and lips, shade Tenderly" },
+    ],
+  },
 };
 
 export default function GuideDetail({ params }: { params: { slug: string } }) {

@@ -1,6 +1,6 @@
 # P37 — « One tube for dark circles, spots and a bit of contour » — À PUBLIER (21/11, 20 h)
 
-**Statut :** programmé — publication **21/11/2026 à 20 h** (heure algérienne) ; à vérifier par le flux du tableau make-up après 19 h GMT
+**Statut :** ✅ **publié le 21/11/2026 à 21:06:57 GMT** (22 h 06 en Algérie — 2 h 06 après le créneau prévu de 20 h), sur `Makeup for Dry Skin Natural Base` — vérifié par le flux RSS du tableau
 **Page de destination :** https://guide-beaute.pages.dev/product/age-rewind-eraser-concealer/ (HTTP 200, tag `eclatia20-20` présent, barre collante active, aucun prix)
 **Dernier pin vers cette page :** **aucun** — la fiche P14 n'a jamais été publiée
 **Tableau :** `Makeup for Dry Skin Natural Base`

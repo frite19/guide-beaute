@@ -241,4 +241,22 @@ export const GUIDES: Guide[] = [
     lectureMin: 5,
     produitsLies: ["revlon-one-step-dryer-volumizer", "revlon-compact-hair-dryer-1875w"],
   },
+  {
+    slug: "party-makeup-dry-skin",
+    type: "guide",
+    titre: "Party Makeup on Dry Skin: Order, Texture and What to Skip",
+    description: "Cream before powder, setting only where you shine, and a touch-up that adds no texture. The evening order for skin that flakes by 9 pm, with no 12-hour promise.",
+    image: "/images/guides/party-makeup-dry-skin.jpg",
+    imageAlt: "A cream color stick, a concealer tube, a mascara wand and a damp makeup sponge on pale linen in warm light",
+    majLe: "2026-12-12",
+    lectureMin: 7,
+    produitsLies: [
+      "ilia-multi-stick-cheek-lip",
+      "age-rewind-eraser-concealer",
+      "volume-length-mascara",
+      "real-techniques-miracle-complexion-sponge",
+      "ceramide-moisturizing-cream",
+      "micellar-makeup-remover-wipes",
+    ],
+  },
 ];
