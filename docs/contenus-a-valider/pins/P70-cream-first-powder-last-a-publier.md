@@ -1,6 +1,6 @@
-# P70 — Cream first, powder last — À PUBLIER (12/12)
+# P70 — Cream first, powder last — PUBLIÉ (12/12)
 
-**Statut :** à programmer pour le 12/12
+**Statut :** ✅ publié le 12/12 à 18 h 16 (17:15:57 GMT), confirmé par le flux RSS du tableau
 **Page :** https://guide-beaute.pages.dev/guides/party-makeup-dry-skin/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** aucun — page publiée le 12/12
 **Tableau :** `Makeup for Dry Skin, Natural Base`
