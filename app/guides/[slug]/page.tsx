@@ -8,6 +8,7 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
 import { PrimeNote } from "@/components/PrimeNote";
+import { clip, articleSchema, breadcrumbSchema } from "@/lib/seo";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const g = GUIDES.find((x) => x.slug === params.slug);
   if (!g) return {};
-  return { title: g.titre, description: g.description, alternates: { canonical: `/guides/${g.slug}/` } };
+  return { title: clip(g.titre, 50), description: clip(g.description, 155), alternates: { canonical: `/guides/${g.slug}/` } };
 }
 
 type Tableau = { entetes: string[]; lignes: string[][] };
@@ -1276,6 +1277,15 @@ export default function GuideDetail({ params }: { params: { slug: string } }) {
   return (
     <>
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({
+        headline: g.titre, description: g.description, image: g.image,
+        dateModified: g.majLe, url: `/guides/${g.slug}/`,
+      })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
+        { name: 'Home', href: '/' },
+        { name: 'Guides', href: '/guides' },
+        { name: g.titre },
+      ])) }} />
       <p style={{ margin: "22px 0 0", fontSize: "0.88rem" }}><Link href="/">Home</Link> / <Link href="/guides">Guides</Link> / {g.titre}</p>
       <h1 style={{ fontFamily: "var(--font-display)", margin: "8px 0" }}>{g.titre}</h1>
       <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min · Updated {g.majLe}</p>

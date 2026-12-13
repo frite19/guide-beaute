@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATEGORIES, getCategory, getProductsByCategory } from "@/data/catalog";
 import { ProductCard } from "@/components/ProductCard";
+import { clip } from "@/lib/seo";
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ slug: c.slug }));
@@ -12,8 +13,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const cat = getCategory(params.slug);
   if (!cat) return {};
   return {
-    title: `${cat.nom}: 2026 Comparison & Top Picks`,
-    description: `${cat.nom} — ${cat.description} Honest comparisons, detailed breakdowns and transparent retailer links.`,
+    title: clip(`${cat.nom}: 2026 Comparison & Top Picks`, 50),
+    description: clip(`${cat.nom} — ${cat.description} Honest comparisons and transparent retailer links.`, 155),
     alternates: { canonical: `/category/${cat.slug}/` },
   };
 }

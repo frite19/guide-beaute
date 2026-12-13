@@ -6,6 +6,7 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
 import { PrimeNote } from "@/components/PrimeNote";
+import { clip, breadcrumbSchema } from "@/lib/seo";
 
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
@@ -15,8 +16,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const p = getProduct(params.slug);
   if (!p) return {};
   return {
-    title: `${p.nom}: What the Specs Say, Pros & Cons`,
-    description: `${p.nom} (${p.marque}) — ${p.description.slice(0, 150)}. Specifications, pros and cons, alternatives and a transparent retailer link.`,
+    title: clip(`${p.nom}: What the Specs Say`, 50),
+    description: clip(`${p.nom} (${p.marque}) — ${p.description}. Pros, cons, specs and alternatives.`, 155),
     alternates: { canonical: `/product/${p.slug}/` },
   };
 }
@@ -46,6 +47,11 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
+        { name: 'Home', href: '/' },
+        { name: cat?.nom ?? 'Products', href: `/category/${p.categorie}` },
+        { name: p.nom },
+      ])) }} />
       <p style={{ margin: "22px 0 0", fontSize: "0.88rem" }}>
         <Link href="/">Home</Link> / <Link href={`/category/${p.categorie}`}>{cat?.nom}</Link> / {p.nom}
       </p>

@@ -6,6 +6,7 @@ import { getProduct } from "@/data/catalog";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
+import { clip, articleSchema, breadcrumbSchema } from "@/lib/seo";
 
 export function generateStaticParams() {
   return COMPARATIFS.map((g) => ({ slug: g.slug }));
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const g = COMPARATIFS.find((x) => x.slug === params.slug);
   if (!g) return {};
-  return { title: g.titre, description: g.description, alternates: { canonical: `/comparisons/${g.slug}/` } };
+  return { title: clip(g.titre, 50), description: clip(g.description, 155), alternates: { canonical: `/comparisons/${g.slug}/` } };
 }
 
 type Bloc = { h2: string; p?: string[]; ul?: string[]; ol?: string[] };
@@ -530,6 +531,15 @@ export default function ComparisonDetail({ params }: { params: { slug: string } 
   return (
     <>
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({
+        headline: g.titre, description: g.description, image: g.image,
+        dateModified: g.majLe, url: `/comparisons/${g.slug}/`,
+      })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
+        { name: 'Home', href: '/' },
+        { name: 'Comparisons', href: '/comparisons' },
+        { name: g.titre },
+      ])) }} />
       <p style={{ margin: "22px 0 0", fontSize: "0.88rem" }}><Link href="/">Home</Link> / <Link href="/comparisons">Comparisons</Link> / {g.titre}</p>
       <h1 style={{ fontFamily: "var(--font-display)", margin: "8px 0" }}>{g.titre}</h1>
       <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min read · Updated {g.majLe}</p>

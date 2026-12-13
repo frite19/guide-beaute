@@ -1,4 +1,4 @@
-export const metadata = { title: "Cookie Policy", description: "Strictly necessary storage only.", alternates: { canonical: "/cookies/" } };
+export const metadata = { title: "Cookie Policy", description: "Which storage Éclatia uses, why it is strictly necessary, and how to control it.", alternates: { canonical: "/cookies/" } };
 
 export default function Page() {
   return (

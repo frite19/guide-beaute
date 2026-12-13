@@ -4,11 +4,12 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import Link from "next/link";
 import { SITE } from "@/data/catalog";
+import { clip } from "@/lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://guide-beaute.pages.dev"),
-  title: { default: "Éclatia — Beauty Guide: Honest Comparisons & Buying Guides", template: "%s — Éclatia" },
-  description: SITE.description,
+  title: { default: "Éclatia — Honest Beauty Comparisons", template: "%s — Éclatia" },
+  description: clip(SITE.description, 155),
   openGraph: {
     type: "website",
     locale: "en_US",

@@ -4,8 +4,11 @@ import { CATEGORIES, PRODUCTS, SITE } from "@/data/catalog";
 import { COMPARATIFS, GUIDES } from "@/data/guides";
 import { ProductCard } from "@/components/ProductCard";
 import { AffiliateButton } from "@/components/AffiliateButton";
+import { clip, organizationSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
+  title: clip("Éclatia — Honest Beauty Comparisons & Guides", 50),
+  description: clip(SITE.description, 155),
   alternates: { canonical: "/" },
 };
 
@@ -26,10 +29,11 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }} />
 
       <section className="hero">
         <div>
-          <span className="hero-eyebrow">✦ Verified comparisons — updated October 2026</span>
+          <span className="hero-eyebrow">✦ Verified comparisons — updated 2026</span>
           <h1>Find the beauty care that is truly made for you.</h1>
           <p className="lead">
             {SITE.nom} compares hot-air brushes, facial skincare and makeup with verifiable criteria.
