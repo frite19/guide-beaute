@@ -246,7 +246,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 08/12 | skincare | `product/truskin-vitamin-c-duo` | **P66** — sérum puis hydratant, vendus ensemble · ✅ publié 08/12 à 18 h 25 (17:25 GMT) |
 | 09/12 | cheveux | `product/revlon-compact-hair-dryer-1875w` | **P67** — 1875 W qui tient dans un sac · ✅ publié 09/12 à 17 h 10 (16:10 GMT) |
 | 10/12 | makeup | `product/age-rewind-eraser-concealer` | **P68** — un tube, trois gestes, teinte 110 · ✅ publié 10/12 à 18 h 34 (17:34 GMT) |
-| 11/12 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | **P69** — un passage ou six minutes : le temps réel par type de cheveux · à programmer 11/12 à 20 h |
+| 11/12 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | **P69** — un passage ou six minutes : le temps réel par type de cheveux · ✅ publié 11/12 à 18 h 44 (17:44 GMT), tableau corrigé le 13/12 |
 | 12/12 | makeup | `guides/party-makeup-dry-skin` | **P70** — crème d'abord, poudre en dernier : l'étape qui fait ressortir les squames à 21 h · ✅ publié 12/12 à 18 h 16 (17:16 GMT) |
 | 13/12 | corps | `comparisons/shea-butter-vs-body-oil` | **P71** — ni l'huile ni le beurre n'ajoutent de l'eau : la séquence qui marche · à publier 13/12 |
 | 14/12 | makeup | `comparisons/concealer-vs-corrector-dry-skin` | correcteur ou anticernes : l'ordre, et la texture qui ne marque pas à midi |

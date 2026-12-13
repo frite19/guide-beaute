@@ -1,6 +1,7 @@
-# P69 — « One pass or six minutes? » — À PUBLIER (11/12, 20 h)
+# P69 — « One pass or six minutes? » — PUBLIÉ (11/12)
 
-**Statut :** ⏳ à programmer pour le 11/12 à 20 h
+**Statut :** ✅ publié le 11/12 à 18 h 44 (17:44 GMT) dans `Makeup for Dry Skin, Natural Base` par erreur ·
+tableau corrigé le 13/12 vers `Hot Air Brush and Hair Styling Ideas`. Lien, image et description inchangés.
 **Page :** https://guide-beaute.pages.dev/comparisons/one-step-brush-vs-powerful-dryer/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P56, le 30/11/2026
 **Tableau :** `Hot Air Brush and Hair Styling Ideas`
