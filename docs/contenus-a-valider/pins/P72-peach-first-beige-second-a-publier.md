@@ -1,6 +1,6 @@
-# P72 — Peach first, beige second — À PUBLIER (14/12)
+# P72 — Peach first, beige second — PUBLIÉ (14/12)
 
-**Statut :** à publier / programmer le 14/12
+**Statut :** ✅ publié le 14/12 à 17 h 18 (16:17:57 GMT), confirmé par le flux RSS du tableau makeup
 **Page :** https://guide-beaute.pages.dev/comparisons/concealer-vs-corrector-dry-skin/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** aucun — page publiée le 06/12
 **Tableau :** `Makeup for Dry Skin, Natural Base`
