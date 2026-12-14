@@ -1,6 +1,8 @@
-# P71 — Oil and butter add no water — À PUBLIER (13/12)
+# P71 — Oil and butter add no water — PUBLIÉ (13/12)
 
-**Statut :** à publier / programmer le 13/12
+**Statut :** ✅ publié le 13/12 · vérifié sur la page du pin le 14/12 :
+`https://www.pinterest.com/pin/1115133557775489835/` — titre, tableau `Body Care for Dry Skin` et lien
+UTM `P71` conformes. Le flux RSS du tableau corps ne l'a jamais affiché (flux incomplet, voir note).
 **Page :** https://guide-beaute.pages.dev/comparisons/shea-butter-vs-body-oil/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P53, le 28/11/2026 (15 jours)
 **Tableau :** `Body Care for Dry Skin`

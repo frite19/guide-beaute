@@ -248,7 +248,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 10/12 | makeup | `product/age-rewind-eraser-concealer` | **P68** — un tube, trois gestes, teinte 110 · ✅ publié 10/12 à 18 h 34 (17:34 GMT) |
 | 11/12 | cheveux | `comparisons/one-step-brush-vs-powerful-dryer` | **P69** — un passage ou six minutes : le temps réel par type de cheveux · ✅ publié 11/12 à 18 h 44 (17:44 GMT), tableau corrigé le 13/12 |
 | 12/12 | makeup | `guides/party-makeup-dry-skin` | **P70** — crème d'abord, poudre en dernier : l'étape qui fait ressortir les squames à 21 h · ✅ publié 12/12 à 18 h 16 (17:16 GMT) |
-| 13/12 | corps | `comparisons/shea-butter-vs-body-oil` | **P71** — ni l'huile ni le beurre n'ajoutent de l'eau : la séquence qui marche · à publier 13/12 |
+| 13/12 | corps | `comparisons/shea-butter-vs-body-oil` | **P71** — ni l'huile ni le beurre n'ajoutent de l'eau : la séquence qui marche · ✅ publié 13/12 (pin 1115133557775489835) |
 | 14/12 | makeup | `comparisons/concealer-vs-corrector-dry-skin` | **P72** — correcteur ou anticernes : l'ordre, et la texture qui ne marque pas à midi · ✅ publié 14/12 à 17 h 18 (16:18 GMT) |
 | 15/12 | cheveux | `product/revlon-one-step-dryer-volumizer` | à définir (dernier pin vers cette page : à vérifier) |
 
@@ -273,6 +273,28 @@ dans la même semaine.
 5. **Tag produit** : toujours l'appareil **visible sur l'image**, jamais le produit dont parle la
    page s'il n'est pas sur le visuel.
 6. **Pas de « Review », pas de « Test »** dans le titre, la description ou l'image.
+
+---
+
+## 4 bis. Vérifier un pin publié (méthode fiable depuis le 14/12)
+
+Le flux RSS d'un tableau est **incomplet et en retard** : P71 (13/12) n'y est jamais apparu alors qu'il était
+en ligne. Ne jamais conclure « pin absent » depuis un flux.
+
+La méthode qui marche : ouvrir la page du pin et lire ce qu'elle contient.
+
+```powershell
+# remplacer l'ID par celui du pin
+$id = "1115133557775489835"
+$h = (Invoke-WebRequest "https://www.pinterest.com/pin/$id/" -UseBasicParsing).Content
+$h -match 'guide-beaute\.pages\.dev/comparisons/shea-butter-vs-body-oil'   # lien
+$h -match 'body-care-dry-skin'                                            # tableau
+[regex]::Match($h,'utm_campaign=P\d+').Value                              # campagne
+```
+
+Le titre se lit avec `https://www.pinterest.com/oembed.json?url=…/pin/<id>/`. Si Farid n'a pas l'ID,
+il l'obtient par ··· → **Copier le lien** ; l'ID est le nombre de 19 chiffres dans l'URL.
+
 
 ---
 
