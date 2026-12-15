@@ -250,7 +250,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 12/12 | makeup | `guides/party-makeup-dry-skin` | **P70** — crème d'abord, poudre en dernier : l'étape qui fait ressortir les squames à 21 h · ✅ publié 12/12 à 18 h 16 (17:16 GMT) |
 | 13/12 | corps | `comparisons/shea-butter-vs-body-oil` | **P71** — ni l'huile ni le beurre n'ajoutent de l'eau : la séquence qui marche · ✅ publié 13/12 (pin 1115133557775489835) |
 | 14/12 | makeup | `comparisons/concealer-vs-corrector-dry-skin` | **P72** — correcteur ou anticernes : l'ordre, et la texture qui ne marque pas à midi · ✅ publié 14/12 à 17 h 18 (16:18 GMT) |
-| 15/12 | cheveux | `product/revlon-one-step-dryer-volumizer` | à définir (dernier pin vers cette page : à vérifier) |
+| 15/12 | cheveux | `product/revlon-one-step-dryer-volumizer` | **P73** — sécher et lifter en un passage ; cheveux fins à normaux, pas au-delà · à publier 15/12 |
 
 **Rééquilibrage du 12/12 :** 3 makeup, 2 corps, 1 skincare, 1 cheveux par semaine. Le makeup est le
 seul tableau qui convertit ; le corps garde sa place pour le reach. Aucune page ne reçoit deux pins
