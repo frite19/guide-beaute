@@ -1,6 +1,8 @@
-# P73 — Dries and lifts in one pass — À PUBLIER (15/12)
+# P73 — Dries and lifts in one pass — PUBLIÉ (15/12)
 
-**Statut :** à publier / programmer le 15/12
+**Statut :** ✅ publié le 15/12 · vérifié sur la page du pin :
+`https://www.pinterest.com/pin/1115133557775641482/` — titre, tableau `Hot Air Brush and Hair Styling Ideas`,
+lien `product/revlon-one-step-dryer-volumizer` et campagne `P73` conformes.
 **Page :** https://guide-beaute.pages.dev/product/revlon-one-step-dryer-volumizer/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P52, le 27/11/2026 (18 jours) — angle différent (le pin P52 parlait de la limite des 1100 W)
 **Tableau :** `Hot Air Brush and Hair Styling Ideas`
