@@ -1,6 +1,6 @@
-# P74 — Ten products, zero routine — À PUBLIER (16/12)
+# P74 — Ten products, zero routine — PUBLIÉ (16/12)
 
-**Statut :** à publier / programmer le 16/12
+**Statut :** ✅ publié le 16/12 à 17 h 21 (16:20:55 GMT), confirmé par le flux RSS du tableau skincare
 **Page :** https://guide-beaute.pages.dev/guides/beginner-glow-routine/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P64, le 06/12/2026 (10 jours) — angle différent (P64 : sérum puis SPF)
 **Tableau :** `Skincare Routine for Beginners`
