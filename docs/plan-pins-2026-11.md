@@ -252,7 +252,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 14/12 | makeup | `comparisons/concealer-vs-corrector-dry-skin` | **P72** — correcteur ou anticernes : l'ordre, et la texture qui ne marque pas à midi · ✅ publié 14/12 à 17 h 18 (16:18 GMT) |
 | 15/12 | cheveux | `product/revlon-one-step-dryer-volumizer` | **P73** — sécher et lifter en un passage ; cheveux fins à normaux, pas au-delà · ✅ publié 15/12 (pin 1115133557775641482) |
 | 16/12 | skincare | `guides/beginner-glow-routine` | **P74** — dix produits, zéro routine : quatre étapes suffisent · ✅ publié 16/12 à 17 h 21 (16:21 GMT) |
-| 17/12 | corps | à définir | |
+| 17/12 | corps | `comparisons/body-oil-vs-body-lotion` | **P75** — trois minutes, pas trente : le moment décide plus que le produit · à publier 17/12 |
 | 18/12 | makeup | à définir | |
 | 19/12 | corps | à définir | |
 | 20/12 | makeup | à définir | |
