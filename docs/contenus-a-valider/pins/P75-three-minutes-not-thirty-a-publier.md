@@ -1,6 +1,6 @@
-# P75 — Three minutes, not thirty — À PUBLIER (17/12)
+# P75 — Three minutes, not thirty — PUBLIÉ (17/12)
 
-**Statut :** à publier / programmer le 17/12
+**Statut :** ✅ publié le 17/12 à 17 h 43 (16:42:54 GMT), confirmé par le flux RSS du tableau corps
 **Page :** https://guide-beaute.pages.dev/comparisons/body-oil-vs-body-lotion/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** avant P39 (pas de pin depuis l'ouverture de ce calendrier) — la page fait 563 impressions
 **Tableau :** `Body Care for Dry Skin`
