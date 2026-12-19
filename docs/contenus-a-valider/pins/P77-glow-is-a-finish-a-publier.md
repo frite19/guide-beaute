@@ -1,6 +1,6 @@
-# P77 — Glow is a finish, not a moisturizer — À PUBLIER (19/12)
+# P77 — Glow is a finish, not a moisturizer — PUBLIÉ (19/12)
 
-**Statut :** à publier / programmer le 19/12
+**Statut :** ✅ publié le 19/12 à 13 h 19 (12:19:41 GMT), confirmé par le flux RSS du tableau corps
 **Page :** https://guide-beaute.pages.dev/guides/body-glow-oil/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** antérieur à ce calendrier (P39+) — le pin existant fait 57 impressions
 **Tableau :** `Body Care for Dry Skin`
