@@ -254,7 +254,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 16/12 | skincare | `guides/beginner-glow-routine` | **P74** — dix produits, zéro routine : quatre étapes suffisent · ✅ publié 16/12 à 17 h 21 (16:21 GMT) |
 | 17/12 | corps | `comparisons/body-oil-vs-body-lotion` | **P75** — trois minutes, pas trente : le moment décide plus que le produit · ✅ publié 17/12 à 17 h 43 (16:43 GMT) |
 | 18/12 | makeup | `comparisons/best-foundation-for-dry-skin` | **P76** — pourquoi le fond de teint fait plat sur peau sèche : le stick mat a besoin d'une crème dessous · à publier 18/12 |
-| 19/12 | corps | à définir | |
+| 19/12 | corps | `guides/body-glow-oil` | **P77** — le glow est une finition, pas un hydratant : deux pompes, peau déjà hydratée · à publier 19/12 |
 | 20/12 | makeup | à définir | |
 
 **Rééquilibrage du 12/12 :** 3 makeup, 2 corps, 1 skincare, 1 cheveux par semaine. Le makeup est le
