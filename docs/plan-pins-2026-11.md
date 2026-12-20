@@ -255,7 +255,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 17/12 | corps | `comparisons/body-oil-vs-body-lotion` | **P75** — trois minutes, pas trente : le moment décide plus que le produit · ✅ publié 17/12 à 17 h 43 (16:43 GMT) |
 | 18/12 | makeup | `comparisons/best-foundation-for-dry-skin` | **P76** — pourquoi le fond de teint fait plat sur peau sèche : le stick mat a besoin d'une crème dessous · à publier 18/12 |
 | 19/12 | corps | `guides/body-glow-oil` | **P77** — le glow est une finition, pas un hydratant : deux pompes, peau déjà hydratée · ✅ publié 19/12 à 13 h 19 (12:19 GMT) |
-| 20/12 | makeup | à définir | |
+| 20/12 | makeup | `guides/beginner-makeup-routine-5-steps` | **P78** — l'anticernes se met après la base, pas avant : l'ordre des cinq étapes · à publier 20/12 |
 
 **Rééquilibrage du 12/12 :** 3 makeup, 2 corps, 1 skincare, 1 cheveux par semaine. Le makeup est le
 seul tableau qui convertit ; le corps garde sa place pour le reach. Aucune page ne reçoit deux pins
