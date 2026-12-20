@@ -6,7 +6,7 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
 import { PrimeNote } from "@/components/PrimeNote";
-import { clip, breadcrumbSchema } from "@/lib/seo";
+import { clip, breadcrumbSchema, formatDateUS } from "@/lib/seo";
 
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
@@ -77,7 +77,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <AffiliateButton url={p.urlAffiliation} productSlug={p.slug} category={p.categorie} merchant={p.marchand} label="See Price on Amazon" />
             <Link className="btn btn-ghost" href="#specifications">See the specifications →</Link>
           </div>
-          <p className="price-note">Page last updated: {p.majLe} · Retailer: {p.marchand}</p>
+          <p className="price-note">Page last updated: {formatDateUS(p.majLe)} · Retailer: {p.marchand}</p>
         </div>
       </div>
 
@@ -102,7 +102,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         <ul>{p.casUsage.map((u) => <li key={u}>{u}</li>)}</ul>
 
         <div className="affiliate-box" style={{ marginTop: 18 }}>
-          <div><strong>Ready to see the current deal?</strong><br /><span style={{ color: "#d9c4b4", fontSize: "0.9rem" }}>Stock, shade and price verified at {p.marchand}.</span></div>
+          <div style={{ flex: "1 1 260px" }}><strong>Why this product is on Éclatia</strong><br /><span style={{ color: "#d9c4b4", fontSize: "0.9rem" }}>{p.pourquoi}</span></div>
           <AffiliateButton url={p.urlAffiliation} productSlug={p.slug} category={p.categorie} merchant={p.marchand} label="See Price on Amazon" />
         </div>
 

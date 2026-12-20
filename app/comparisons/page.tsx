@@ -19,7 +19,7 @@ export default function ComparisonsPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className="cover" src={g.image} alt={g.imageAlt} loading="lazy" />
             <div className="card-body">
-              <span className="badge">Comparison · {g.lectureMin} min · Updated {g.majLe}</span>
+              <span className="badge">Comparison · {g.lectureMin} min</span>
               <h3><Link href={`/comparisons/${g.slug}`}>{g.titre}</Link></h3>
               <p className="muted">{g.description}</p>
               <Link className="btn btn-ghost btn-small" href={`/comparisons/${g.slug}`}>Read comparison</Link>

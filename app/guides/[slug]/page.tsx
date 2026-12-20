@@ -8,7 +8,7 @@ import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
 import { PrimeNote } from "@/components/PrimeNote";
-import { clip, articleSchema, breadcrumbSchema } from "@/lib/seo";
+import { clip, articleSchema, breadcrumbSchema, formatDateUS } from "@/lib/seo";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -39,6 +39,8 @@ type Contenu = {
   blocs: Bloc[];
   /** Encart produit affiché après le bloc d'index donné (0 = premier bloc). */
   ctaApresBloc?: number;
+  /** Phrase qui explique pourquoi le produit de l'encart est sur cette page. */
+  raisonEncart?: string;
   faq?: { q: string; a: string }[];
   /** Maillage interne : uniquement des pages publiées. */
   liens?: { href: string; label: string }[];
@@ -46,6 +48,7 @@ type Contenu = {
 
 const CONTENUS: Record<string, Contenu> = {
   "beginner-makeup-routine-5-steps": {
+    raisonEncart: "The fragrance-free cream that serves as step 1 of this routine: on damp skin, before the makeup base.",
     intro: [
       "A beginner routine fails for a boring reason: too many steps in the wrong order, with too much product. Five steps, in a fixed sequence, cover a finished face — and two of those five are skin care, not makeup.",
       "Below: the five steps and why each one sits where it does, what to buy first if you are starting from nothing, the four steps you can skip without looking unfinished, the exact quantities, and how to take it off without undoing the work.",
@@ -194,6 +197,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "lashes-fall-flat-by-noon": {
+    raisonEncart: "The mechanical step this guide is built on: curl before mascara, no heat, three replacement pads included.",
     intro: [
       "Straight lashes do not stay curled because nothing holds them there. A curler bends the fibre; mascara then either locks that bend in place or pulls it back down, depending on the formula and on the order you apply it.",
       "Below: the order that works, the three-press method, why the curl collapses by lunchtime, manual versus heated, and the one thing no product on this page will do.",
@@ -324,6 +328,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "makeup-brush-set-how-many-brushes": {
+    raisonEncart: "The sponge that does the blending work: one of the four tools that cover a full face.",
     intro: [
       "A brush set is sold as a number, and the number is the least useful information on the box. Twelve brushes do not make a better face than four; they make a cheaper way to buy the four, with eight extras that cover looks most people never do.",
       "Below: the four brushes that do almost all the work, what each extra brush in a big set is actually for, when a set is a better buy than one brush at a time, synthetic versus natural bristles, and the washing routine that decides whether a cheap brush lasts two months or two years.",
@@ -482,6 +487,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "body-oil-before-or-after-lotion": {
+    raisonEncart: "The cream step of the order: fragrance-free, on damp skin, before the oil.",
     intro: [
       "There are two ways to put on a body oil, and only one of them works. If the oil goes on first and the lotion on top, the lotion ends up sitting on the film of oil: it cannot sink in. The skin feels greasy on the surface and still tight underneath.",
       "The order that works is the opposite: lotion first, on skin that is still damp, then oil on top. Below: the mechanism in plain terms, the exact sequence, the quantities, and the three cases where the rule changes.",
@@ -594,6 +600,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "dry-body-oil-vs-body-lotion": {
+    raisonEncart: "The lotion-side pick for very dry skin: fragrance-free cream on damp skin, before any oil.",
     intro: [
       "\u201cDry oil\u201d does not mean an oil that dries the skin out. It describes a formula built to sink in fast and leave a satin finish instead of a greasy film. A lotion brings water and emollients and leaves the skin soft, usually matte.",
       "So the choice is not about which one hydrates more. It is about the finish you want, the time you have before getting dressed, and whether your skin feels tight after a shower. Below: what actually differs, the three profiles, and the mistake that cancels the benefit of both products.",
@@ -791,6 +798,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "body-glow-oil": {
+    raisonEncart: "The hydration step under the glow oil: raw shea butter for the very dry areas that still feel tight.",
     intro: [
       "A body glow oil is not a moisturizer with extra shine. It is a finishing product: it goes on last, over skin that is already hydrated, and its only job is the way the skin catches the light. Used that way, two pumps cover both legs.",
       "The confusion comes from two words that look interchangeable and are not: glow and shimmer. One is a finish, the other is a particle. Below: the four product types side by side, the 4-step method, the two mistakes that turn a sheen into grease, and who should skip it altogether.",
@@ -909,6 +917,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "fragrance-free-body-oil-sensitive-skin": {
+    raisonEncart: "The fragrance-free cream that passes the check on this page: no added fragrance, face and body, 19 oz tub.",
     intro: [
       "Sensitive skin on the body is usually not reacting to the oil itself, but to what was added to it: fragrance, essential oils, alcohol high in the list. The problem is that the label rarely says so in plain words.",
       "Three mentions look like the same promise and are not: fragrance-free, unscented, and natural scent. Below: what each one means, the five lines to look for in an ingredient list, the 3-day patch test, and what a body oil will not fix.",
@@ -1021,6 +1030,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "hair-oil-vs-body-oil": {
+    raisonEncart: "The plain, fragrance-free oil that can be shared between the ends of the hair and the body.",
     intro: [
       "One bottle on the shelf, two possible uses. Sometimes that works, and the reason it works is not the oil: it is the formula around it. A body oil is built to leave a film on skin. A hair oil is built to glide through the fibre without weighing it down.",
       "Below: what actually differs, which oils genuinely work on both, the one product in this catalogue that is marketed for both uses, and the three cases where sharing a product goes wrong.",
@@ -1131,6 +1141,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "party-makeup-dry-skin": {
+    raisonEncart: "The cream color stick for cheeks and lips: the cream-before-powder step this evening routine relies on.",
     intro: [
       "An evening face on dry skin rarely fails at the base. It fails at the powder, two hours later, when the flakes come back through the makeup and the shimmer has found every patch. Buying another foundation does not fix that. The order, the amount and knowing where to stop setting do.",
       "Below: the sequence for a night out, what changes from a daytime routine, the four products that carry the whole look, how to touch up in a bathroom mirror without adding texture, and how to take it off the same night so the next morning is not worse than before.",
@@ -1257,6 +1268,7 @@ const CONTENUS: Record<string, Contenu> = {
     ],
   },
   "essential-oils-for-body-care": {
+    raisonEncart: "The cream step after the shower: fragrance-free, on damp skin, before the oil blend.",
     intro: [
       "A store-bought body oil rarely tells you what is inside its scent: one word, “fragrance,” or a short list of essential oils with no amounts. Mixing your own gives you the exact drop count and a scent you chose. It also puts concentrated plant extracts in your hands. The difference between a pleasant blend and an irritated skin is mostly the dose, and whether the oils were diluted before they touched the skin.",
       "The recipes below come from Monika Werner's Les huiles essentielles (Éditions Vigot, 2002), a practical book on essential oils with a long section on body care. We translated the drop counts and the safety limits and checked every one against the page. We also set aside the book's therapeutic promises, because most of them are the author's opinion rather than measured results. Below: the dilution limits, the carrier oils, five after-shower blends, and what we chose not to repeat.",
@@ -1535,7 +1547,7 @@ export default function GuideDetail({ params }: { params: { slug: string } }) {
       ])) }} />
       <p style={{ margin: "22px 0 0", fontSize: "0.88rem" }}><Link href="/">Home</Link> / <Link href="/guides">Guides</Link> / {g.titre}</p>
       <h1 style={{ fontFamily: "var(--font-display)", margin: "8px 0" }}>{g.titre}</h1>
-      <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min · Updated {g.majLe}</p>
+      <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min · Updated {formatDateUS(g.majLe)}</p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={g.image} alt={g.imageAlt} style={{ borderRadius: 18, width: "100%", maxHeight: 380, objectFit: "cover" }} />
       <div className="prose" style={{ marginTop: 16 }}>
@@ -1584,10 +1596,10 @@ export default function GuideDetail({ params }: { params: { slug: string } }) {
             </section>
             {c.ctaApresBloc === i && encart && (
               <div className="affiliate-box" style={{ marginTop: 18 }}>
-                <div>
+                <div style={{ flex: "1 1 260px" }}>
                   <strong>{encart.nom}</strong><br />
                   <span style={{ color: "#d9c4b4", fontSize: "0.9rem" }}>
-                    Stock, size and price are confirmed at {encart.marchand} when you click.
+                    {c.raisonEncart ?? encart.pourquoi}
                   </span>
                 </div>
                 <AffiliateButton

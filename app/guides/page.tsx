@@ -19,7 +19,7 @@ export default function GuidesPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className="cover" src={g.image} alt={g.imageAlt} loading="lazy" />
             <div className="card-body">
-              <span className="badge">Guide · {g.lectureMin} min · Updated {g.majLe}</span>
+              <span className="badge">Guide · {g.lectureMin} min</span>
               <h3><Link href={`/guides/${g.slug}`}>{g.titre}</Link></h3>
               <p className="muted">{g.description}</p>
               <Link className="btn btn-ghost btn-small" href={`/guides/${g.slug}`}>Read guide</Link>

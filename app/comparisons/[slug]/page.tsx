@@ -6,7 +6,7 @@ import { getProduct } from "@/data/catalog";
 import { AffiliateButton } from "@/components/AffiliateButton";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyBuyBar } from "@/components/StickyBuyBar";
-import { clip, articleSchema, breadcrumbSchema } from "@/lib/seo";
+import { clip, articleSchema, breadcrumbSchema, formatDateUS } from "@/lib/seo";
 
 export function generateStaticParams() {
   return COMPARATIFS.map((g) => ({ slug: g.slug }));
@@ -542,7 +542,7 @@ export default function ComparisonDetail({ params }: { params: { slug: string } 
       ])) }} />
       <p style={{ margin: "22px 0 0", fontSize: "0.88rem" }}><Link href="/">Home</Link> / <Link href="/comparisons">Comparisons</Link> / {g.titre}</p>
       <h1 style={{ fontFamily: "var(--font-display)", margin: "8px 0" }}>{g.titre}</h1>
-      <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min read · Updated {g.majLe}</p>
+      <p style={{ color: "var(--muted)" }}>{g.description} · {g.lectureMin} min read · Updated {formatDateUS(g.majLe)}</p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={g.image} alt={g.imageAlt} style={{ borderRadius: 18, width: "100%", maxHeight: 380, objectFit: "cover" }} />
       <div className="prose" style={{ marginTop: 16 }}>
@@ -559,15 +559,17 @@ export default function ComparisonDetail({ params }: { params: { slug: string } 
         {produits.length > 0 && (
           <div className="affiliate-box" style={{ marginTop: 18 }}>
             <div style={{ flex: "1 1 240px" }}>
-              <strong>Want to see the current offers?</strong><br />
+              <strong>Products linked in this comparison</strong><br />
               <span style={{ color: "#d9c4b4", fontSize: "0.9rem" }}>
-                Stock, size and price are confirmed at the retailer when you click.
+                Why each one is here — then size, stock and price at Amazon when you click.
               </span>
             </div>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
               {produits.map((p) => p && (
-                <div key={p.slug} style={{ display: "flex", flexDirection: "column", gap: 6, minWidth: 210 }}>
-                  <span style={{ color: "#d9c4b4", fontSize: "0.85rem", lineHeight: 1.3 }}>{p.nom}</span>
+                <div key={p.slug} style={{ display: "flex", flexDirection: "column", gap: 6, minWidth: 210, flex: "1 1 210px", maxWidth: 320 }}>
+                  <span style={{ color: "#d9c4b4", fontSize: "0.85rem", lineHeight: 1.35 }}>
+                    <strong>{p.nom}</strong><br />{p.pourquoi}
+                  </span>
                   <AffiliateButton
                     url={p.urlAffiliation}
                     productSlug={p.slug}
