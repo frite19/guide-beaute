@@ -28,6 +28,8 @@ type Bloc = {
   ul?: string[];
   ol?: string[];
   tableau?: Tableau;
+  /** Photo illustrative optionnelle, affichée après le tableau du bloc. */
+  photo?: { src: string; alt: string; legende?: string };
 };
 
 type Contenu = {
@@ -1254,6 +1256,251 @@ const CONTENUS: Record<string, Contenu> = {
       { href: "/product/ilia-multi-stick-cheek-lip", label: "ILIA Multi-Stick, cheeks and lips, shade Tenderly" },
     ],
   },
+  "essential-oils-for-body-care": {
+    intro: [
+      "A store-bought body oil rarely tells you what is inside its scent: one word, “fragrance,” or a short list of essential oils with no amounts. Mixing your own gives you the exact drop count and a scent you chose. It also puts concentrated plant extracts in your hands. The difference between a pleasant blend and an irritated skin is mostly the dose, and whether the oils were diluted before they touched the skin.",
+      "The recipes below come from Monika Werner's Les huiles essentielles (Éditions Vigot, 2002), a practical book on essential oils with a long section on body care. We translated the drop counts and the safety limits and checked every one against the page. We also set aside the book's therapeutic promises, because most of them are the author's opinion rather than measured results. Below: the dilution limits, the carrier oils, five after-shower blends, and what we chose not to repeat.",
+    ],
+    reponse:
+      "The rule is a drop count: no more than 20 drops of essential oil in total per 50 ml (1.7 fl oz) of carrier oil, mixed into the carrier, never dropped neat into a bath or onto the skin. In bathwater, 3 to 5 drops first mixed into cream, whole milk or honey, and never more than 10. Keep citrus oils, bergamot, angelica and St. John's wort out of the sun. And an essential oil blend is still a fragrance: on the body it goes on after your lotion, on top, never instead of it.",
+    blocs: [
+      {
+        h2: "The dilution rule, in drops",
+        p: [
+          "The book counts in drops rather than percentages, which makes the limit easy to remember: a 50 ml body oil takes no more than 20 drops of essential oil in total, or about one drop per 2.5 ml of carrier.",
+          "Two other rules keep a blend pleasant. Essential oils do not dissolve in water: poured neat into a bath, they float on the surface and can irritate the skin. They need something to cling to first, such as cream, whole milk or honey. And a diffuser is not a perfume: 3 to 5 drops are enough for a room of at least 170 sq ft (16 m²), never more than 10.",
+          "Perfume recipes are far more concentrated than a body oil, because perfume goes on pulse points rather than all over the body. Keep the two uses separate.",
+        ],
+        tableau: {
+          entetes: ["Use", "Essential oil", "Mix it with"],
+          lignes: [
+            ["Body oil", "Up to 20 drops per 50 ml (1.7 fl oz) of carrier", "Jojoba, sweet almond or macadamia oil"],
+            ["Roll-on perfume", "8 to 20 drops per 10 ml of jojoba, depending on the blend", "10 ml jojoba oil (the book's perfume recipes)"],
+            ["Bath", "3 to 5 drops; never more than 10", "50 to 100 ml cream, 1 teaspoon whole milk or 1 teaspoon honey"],
+            ["Foot bath", "2 to 3 drops, or 8 drops in the 4-liter recipe below", "1 tablespoon honey or cream, mixed in before the water"],
+            ["Diffuser", "3 to 5 drops; never more than 10", "Water in the diffuser dish"],
+          ],
+        },
+      },
+      {
+        h2: "Which carrier oil to choose",
+        p: [
+          "The carrier is not a filler. It is what dilutes the essential oils and carries them onto the skin, so its texture decides how the blend feels. The book names three favorites for body blends and a few more it considers well tolerated.",
+          "The book also mentions apricot kernel, hazelnut, olive, sesame and wheat germ oils, and infusions of calendula, arnica, carrot and poppy; it notes that their scent can be strong. Two unscented carriers from this site's list work for these blends: Cliganic Organic Jojoba Oil, marketed as cold-pressed, unrefined and fragrance-free, and Handcraft Blends Fractionated Coconut Oil, marketed as a liquid carrier for massage and for diluting essential oils. Fractionated coconut oil is not in the book's list, but it is lighter and comes in larger bottles.",
+        ],
+        tableau: {
+          entetes: ["Carrier oil", "What the book says", "Worth knowing"],
+          lignes: [
+            ["Jojoba", "Technically a liquid wax, not an oil; no scent, does not go rancid, absorbs quickly; the book calls it an ideal base for perfume", "Keeps best away from heat and light (the book stores it below 59 °F / 15 °C)"],
+            ["Sweet almond", "Pressed from almond kernels; rich in unsaturated fatty acids and vitamins; the almond scent varies with origin", "A tree-nut oil: ask a doctor first if you have a nut allergy"],
+            ["Macadamia", "Cold-pressed from the nuts; light nutty scent; well absorbed and leaves a satin finish", "Also a tree-nut oil, with the same caution"],
+            ["St. John's wort", "Not a plain oil but an infusion of St. John's wort flowers in olive oil, deep red; the book calls it red oil", "Increases the skin's sensitivity to light, as the book itself warns: skip it if the skin will see the sun"],
+          ],
+        },
+      },
+      {
+        h2: "Patch-test first, and the rules that come with the bottle",
+        p: [
+          "Essential oils are concentrated extracts. Used at the right dose they are usually well tolerated; used neat, or in a blend that does not suit a particular skin, they can cause redness, itching or a rash. The book's precautions are listed here, with one exception: we did not keep its claim that the blends are safe for pregnant women, young children and older adults. If you are pregnant or breastfeeding, ask a doctor or pharmacist before using essential oils, and do not use a blend on a young child without medical advice.",
+        ],
+        ul: [
+          "Patch-test first. The book says to put a drop in the crook of the elbow and watch for redness. We recommend the fuller version used across this site: apply a little of the finished, diluted blend to the inside of the elbow and wait three days before using it on the body. A reaction does not always show up in the first hour.",
+          "Never use an essential oil undiluted on the skin. The book dilutes them in a carrier oil for skin use, because undiluted oils usually act too strongly.",
+          "Keep essential oils out of the reach of children.",
+          "Do not use a blend without a break. The book warns against uninterrupted use, and against reaching for a bottle at the first sign of discomfort.",
+          "Avoid the sun after the photosensitive oils: angelica, bergamot and, to a lesser degree, all citrus oils — grapefruit, lemon, lime, mandarin, orange — as well as St. John's wort. They can increase the skin's sensitivity to light, and the book flags them every time they appear in a recipe.",
+          "Do not swallow essential oils. The book allows internal use in a few cases; we do not translate those passages. Swallowing essential oils should be decided with a doctor or pharmacist.",
+          "See a doctor if a problem lasts more than three days or returns when you stop using the blend, and without delay in case of severe or unexplained pain, high fever, an open wound or a large burn (the book's own warning).",
+        ],
+      },
+      {
+        h2: "Five body oils for after the shower",
+        p: [
+          "These are the book's five body oil recipes for women and men. Each is built on 50 ml (1.7 fl oz) of carrier oil — jojoba, sweet almond or macadamia — and each stays under the ceiling of 20 drops per 50 ml. The scent descriptions are the book's; the blend names are translated where the French ones would not read naturally in English.",
+        ],
+        tableau: {
+          entetes: ["Blend", "Scent (book's description)", "Drops per 50 ml of carrier oil"],
+          lignes: [
+            ["La Vie en Rose", "Warm, floral, sensual", "5 sandalwood + 5 rosewood + 3 rose centifolia"],
+            ["Orange Blossom (Fleur d'Oranger)", "Fresh, fruity, sunny", "3 neroli + 1 lime + 1 orange"],
+            ["Eros", "Balsamic and sensual, for men", "1 rosewood + 1 vetiver + 1 coriander + 7 petitgrain"],
+            ["Tuscany (Toscane)", "Spicy freshness, for men", "2 cypress + 2 juniper + 1 ginger + 2 lavender + 7 grapefruit"],
+            ["Flower Power", "Very floral, for men and women", "2 cypress (or 2 cedarwood) + 4 ylang-ylang + 1 jasmine + 2 rose centifolia + 2 neroli + 4 petitgrain"],
+          ],
+        },
+        photo: {
+          src: "/images/guides/essential-oils-body-care-blends.jpg",
+          alt: "Two unlabeled amber dropper bottles and a small glass bowl of golden oil on pale linen, with dried rose petals and a lavender sprig (illustrative photo)",
+          legende: "Illustrative photo generated for this guide: plain amber bottles, no labels. Not a product shot.",
+        },
+      },
+      {
+        h2: "How to mix it and when to apply it",
+        p: [
+          "The rule is the same as in our guide on body oil and lotion: cream first, oil last. CeraVe Moisturizing Cream, fragrance-free and sold in a 19 oz tub, is the cream step used on this site's body guides: on damp skin, before the oil.",
+          "Two of the five blends contain citrus oils: lime and orange in Orange Blossom, grapefruit in Tuscany. The book warns that citrus oils can make the skin more sensitive to the sun, so use those two after an evening shower and keep the oiled skin out of direct sun. On oily or breakout-prone skin, skip the oil on the chest and back.",
+        ],
+        ol: [
+          "Pour the carrier into a dark glass bottle. Add the essential oils drop by drop, counting as you go.",
+          "Close the bottle and roll it between your palms, or turn it upside down a few times. The book asks you not to shake it.",
+          "Label the bottle with the blend, its ingredients and the date.",
+          "Let it rest for a few weeks before judging the scent: the book notes that a blend rounds out and gets smoother with time, the way a perfume does.",
+          "After the shower, apply your lotion or cream first, on skin that is still damp. Then put 2 to 3 pumps of the oil in your palm and press it onto the areas that still feel tight — shins, elbows, knees. The oil slows water loss; it does not bring water, and on very dry skin it does not replace the lotion.",
+          "The book's shortcut: stir half a teaspoon of a finished roll-on perfume into 50 ml of carrier oil to turn it into a body oil.",
+        ],
+      },
+      {
+        h2: "The leg massage blend, without the promises",
+        p: [
+          "The book gives two more blends for the legs, built on 100 ml (3.4 fl oz) of jojoba or macadamia oil, and presents them as anti-cellulite oils. We translated the formula, not the promise: no topical oil or cream has been shown to remove cellulite. The book itself is more honest than most marketing on this point — it writes that even the most expensive anti-cellulite creams only work alongside other measures: exercise, plenty of water, a varied diet, daily brushing and alternating warm and cool showers.",
+          "Both blends stay under the dilution ceiling: 22 to 25 drops per 100 ml is about half the maximum for that volume. As a massage oil, either one makes a slow, firm leg massage more pleasant, and that is the use we can stand behind. The warning on the same page of the book is worth repeating: grapefruit essential oil can increase the skin's sensitivity to light, so apply the blend after an evening shower and keep treated legs out of direct sun.",
+        ],
+        tableau: {
+          entetes: ["Leg massage blend", "Drops per 100 ml of jojoba or macadamia oil"],
+          lignes: [
+            ["As the book gives it", "10 grapefruit + 5 cypress + 5 rosemary + 2 ginger"],
+            ["The book's variant", "10 grapefruit + 5 cypress + 5 juniper + 5 lavender"],
+          ],
+        },
+      },
+      {
+        h2: "A foot massage at the end of the day",
+        p: [
+          "The book's nicest idea needs no recipe at all: a scented oil massage for the feet in the evening. Warm a little of one of the body oils above between your palms, then:",
+        ],
+        ol: [
+          "Spread the oil over the whole foot.",
+          "Massage the sole with both thumbs, going by feel.",
+          "Work between the toes, then each toe on its own, starting with the little toe.",
+          "Finish by stroking the foot several times toward the toes.",
+        ],
+      },
+      {
+        h2: "The foot bath and the hand balm",
+        p: [
+          "For a foot bath, the book mixes 5 drops of cypress and 3 drops of lavender with 1 tablespoon of honey or cream and adds it to 4 liters (a little over 1 gallon) of warm water. Soak for 5 to 10 minutes, once or twice a day, dry carefully and put on warm socks. Keep the water at or below 100.4 °F (38 °C), the same limit as for a full bath. The book presents this soak for feet that sweat or smell; treat it as a comfort ritual, not a treatment.",
+          "The book's rich hand balm also suits the skin and nails of the feet. For 30 ml (1 fl oz) of jojoba, sweet almond or macadamia oil, it uses 10 g anhydrous lanolin, 3 g cocoa butter, 3 g beeswax, 40 ml (1.35 fl oz) neroli hydrosol (orange blossom water), 2 drops Siam benzoin and 1 drop neroli (or lime, or another citrus), applied twice a day. The book gives the full preparation on page 78 of the printed edition; follow it exactly. Because it contains a water-based hydrosol, it will not keep the way a simple oil does: make a small batch.",
+        ],
+      },
+      {
+        h2: "Bath, shower and diffuser",
+        p: [
+          "A scented bath is the one place where dilution is most often skipped, and where it matters most. The book's picks for a relaxing bath are rose, neroli, sandalwood and lavender; you can also use the essential oil part of one of the body oil blends above, at the same drop count. The book's method:",
+          "For the shower, the book suggests scenting a neutral liquid soap with a few drops of essential oil; it gives no drop count for that, so we do not publish it as a recipe. In a diffuser, 3 to 5 drops in the water dish are enough for a room of at least 170 sq ft (16 m²), never more than 10 drops. Switch it off after one or two hours, and keep it out of the reach of children. The book recommends distilled water in the dish, which leaves less mineral deposit.",
+        ],
+        ol: [
+          "Fill the tub first. Water temperature: 95 to 100.4 °F (35 to 38 °C). The book's warning: never above 100.4 °F (38 °C) for pregnant women, children, people with heart or circulation problems, and older adults.",
+          "Mix 3 to 5 drops of essential oil — never more than 10 — into 50 to 100 ml (1.7 to 3.4 fl oz) of cream, 1 teaspoon of whole milk, or 1 teaspoon of honey. Stir, then add the mixture to the water. The cream, milk or honey is what disperses the oil; without it, the oil floats on the surface.",
+          "Soak for 10 to 15 minutes, then get out and dry off well.",
+        ],
+        photo: {
+          src: "/images/guides/essential-oils-body-care-bath.jpg",
+          alt: "A bathtub filled with warm water and thin steam, a wooden stool holding an unlabeled amber bottle, a lit candle and a folded cream towel (illustrative photo)",
+          legende: "Illustrative photo generated for this guide. Not a product shot.",
+        },
+      },
+      {
+        h2: "Hair: what the book proposes, and where we stop",
+        p: [
+          "The book mixes essential oils into unscented shampoo: 100 ml (3.4 fl oz) of neutral shampoo, the drops below, mixed and left to rest for two weeks before the first use.",
+          "It calls these anti-dandruff, hair-loss or fine-hair shampoos and says they act on the scalp. We kept the blends as a scented shampoo, not as a hair-loss treatment: no shampoo stops shedding that comes from genetics, hormones, iron deficiency or illness, and the book gives no test to support its claim. If your hair is thinning, a doctor or a dermatologist is the place to start.",
+        ],
+        tableau: {
+          entetes: ["Shampoo blend (per 100 ml of unscented shampoo)", "Drops"],
+          lignes: [
+            ["Cedarwood, clary sage, lavender", "7 cedarwood + 3 clary sage + 5 lavender"],
+            ["Lemon, rosemary, cypress", "10 lemon + 5 rosemary + 2 cypress"],
+            ["Sandalwood, coriander, ylang-ylang, grapefruit", "5 sandalwood + 3 coriander + 3 ylang-ylang + 4 grapefruit"],
+          ],
+        },
+      },
+      {
+        h2: "Perfume from the same shelf",
+        p: [
+          "The book's last body-care chapter is on perfume, and it works on the same principle as the body oils. A perfume is built on three notes: the top note, what you smell first (citrus oils and conifers); the heart note, usually floral, which gives the perfume its character; and the base note — woods, roots and resins such as sandalwood, rosewood, cedarwood, vetiver or Siam benzoin — which holds the blend together and lasts longest.",
+          "Three to five oils are enough for a complete scent, the book says; commercial perfumes often contain more than a hundred, and more does not mean better. The book's own perfume recipes are built on one of two formats:",
+        ],
+        tableau: {
+          entetes: ["Format", "Recipe", "How to mix"],
+          lignes: [
+            ["Roll-on perfume", "10 ml jojoba oil + the drops of the blend", "Put the jojoba in a 10 ml dark glass bottle, add the drops, close and roll between the palms"],
+            ["Eau de toilette or aftershave", "30 ml 90% alcohol + 70 ml water or hydrosol + the drops", "Dissolve the oils in the alcohol, shake, then top up with water or hydrosol. For sensitive skin, the book lowers the alcohol to 10 ml and raises the water to 90 ml"],
+          ],
+        },
+      },
+      {
+        h2: "Three perfume formulas, and a caution",
+        p: [
+          "Let either format mature for four weeks before wearing it: the book notes that the top note calms down and the blend rounds out. Label the bottle with its name, its composition and the date. Kept away from heat and light, perfumes last for years.",
+          "The book gives nine formulas in all; besides the three below, they are Sunshine Reggae, One Thousand and One Nights (Les Mille et Une Nuits), Amazonas, Attraction, Elf Dance (Danse des elfes) and Wild Bee (Abeille sauvage). Mandarin, lime and grapefruit are citrus oils: the sun warning above applies to these perfumes too.",
+        ],
+        tableau: {
+          entetes: ["Blend", "Base", "Drops", "Book's description"],
+          lignes: [
+            ["Rose Petal (Pétale de rose)", "10 ml jojoba", "3 sandalwood + 5 rosewood + 1 Damask rose + 2 rose centifolia + 3 neroli", "Very warm and floral"],
+            ["Sulamite", "10 ml jojoba", "8 sandalwood + 4 Siam benzoin + 2 rose + 2 jasmine + 4 mandarin", "Voluptuous, balsamic and sweet"],
+            ["Embrace", "30 ml 90% alcohol + 70 ml witch hazel hydrosol", "1 Siam benzoin + 3 rosewood + 5 sandalwood + 1 ylang-ylang + 7 lime", "Aftershave for men"],
+          ],
+        },
+      },
+      {
+        h2: "What we left out of the book",
+        p: [
+          "Translating a 2002 book faithfully does not mean publishing everything in it. These are the passages we set aside, and why.",
+        ],
+        ul: [
+          "“Essential oils do not interact with medication.” We did not keep this sentence. Some essential oils are known to interact with medicines, and if you take prescription drugs, a pharmacist is the person to ask before using them regularly.",
+          "“No side effects.” Essential oils can irritate the skin and cause allergic reactions, especially at high doses or on reactive skin. The book itself warns that an overdose can bring on a headache or mild nausea, and that oils added neat to a bath can irritate the skin.",
+          "Internal use. The book allows a few essential oils by mouth in specific cases. We do not reproduce those uses: swallowing essential oils can be harmful, and it belongs under medical advice.",
+          "Therapeutic promises. The book presents blends for cellulite, varicose veins, hair loss, immunity, dental problems, hormones and more. We kept the recipes and left out the promises. A scented oil can make a routine pleasant; it is not a medicine.",
+          "Mouthwash recipes. The book mixes essential oils into hydrosols and presents them as preventing cavities, gum disease and bad breath. We did not translate them as a treatment: mouthwash does not replace brushing and flossing, essential oils should not be swallowed, and a dentist is the person to ask. The one sentence from that page worth keeping is the book's own emphasis: a mouthwash is no substitute for brushing your teeth.",
+        ],
+      },
+      {
+        h2: "How this page was built",
+        p: [
+          "No test, no lab result, no invented trial. The drop counts, ratios, temperatures and warnings here were translated from Monika Werner, Les huiles essentielles (Éditions Vigot, 2002; first published in German in 1999), from the chapters on dilution and carrier oils and on body care, baths, hair and perfume. The French wording of every recipe was checked against the page, and the oil names were checked one by one where the two languages use different words: rose centifolia for rose centfeuilles, rosewood for bois de rose, clary sage for sauge sclarée, St. John's wort for millepertuis, neroli hydrosol for hydrolat de fleur d'oranger, litsea cubeba for litsée.",
+          "Product details quoted here come from the retailer listings checked in October and November 2026: Cliganic Organic Jojoba Oil, marketed as cold-pressed, unrefined and fragrance-free; Handcraft Blends Fractionated Coconut Oil, marketed as a liquid carrier for massage and for diluting essential oils; CeraVe Moisturizing Cream, fragrance-free, in a 19 oz tub. The photos are illustrative images generated for this guide, not product shots. The safety additions that are ours and not the book's — the three-day patch test, the nut-allergy note, the pregnancy and children caution, the drug-interaction caution — are standard practice. This page is not medical advice; essential oils are not a substitute for a doctor's opinion.",
+        ],
+      },
+    ],
+    ctaApresBloc: 4,
+    faq: [
+      {
+        q: "How many drops of essential oil go in a body oil?",
+        a: "No more than 20 drops in total per 50 ml (1.7 fl oz) of carrier oil. The book's five after-shower blends use 5 to 15 drops per 50 ml, so they all stay under that limit.",
+      },
+      {
+        q: "Can I put essential oils directly in my bath?",
+        a: "Not neat. Essential oils do not dissolve in water and would float on the surface, where they can irritate the skin. Mix 3 to 5 drops (never more than 10) into cream, whole milk or honey first, then add the mixture to the bath.",
+      },
+      {
+        q: "Which essential oils should I avoid in the sun?",
+        a: "The book names angelica, bergamot and, to a lesser degree, all citrus oils — grapefruit, lemon, lime, mandarin, orange — plus St. John's wort. They can increase the skin's sensitivity to light. Do not put them on skin that will be exposed to the sun, and use those blends after an evening shower.",
+      },
+      {
+        q: "Can I make these blends with fractionated coconut oil?",
+        a: "Yes. A light, unscented carrier oil works: fractionated coconut oil is not in the book's list, but it is marketed as a carrier for diluting essential oils, stays liquid and comes in larger bottles. Sweet almond and macadamia are the other carriers the book recommends for body blends.",
+      },
+      {
+        q: "Can I use essential oils during pregnancy or on children?",
+        a: "The book says its blends are safe for pregnant women and young children. We do not repeat that: ask a doctor or pharmacist before using essential oils if you are pregnant or breastfeeding, and do not use a blend on a young child without medical advice.",
+      },
+      {
+        q: "Can I add essential oils to my shampoo?",
+        a: "Yes, as a scent: the book mixes up to 17 drops in 100 ml of unscented shampoo and lets it rest for two weeks. Do not expect it to stop hair loss or treat dandruff; the book gives no test for those claims.",
+      },
+    ],
+    liens: [
+      { href: "/guides/body-oil-before-or-after-lotion", label: "Body oil before or after lotion? The correct order" },
+      { href: "/guides/fragrance-free-body-oil-sensitive-skin", label: "Fragrance-free body oil for sensitive skin: what to check" },
+      { href: "/comparisons/shea-butter-vs-body-oil", label: "Shea butter vs body oil: which one for dry skin" },
+      { href: "/guides/hair-oil-vs-body-oil", label: "Hair oil vs body oil: can you use one for both?" },
+      { href: "/product/cliganic-jojoba-oil-4oz", label: "Cliganic Organic Jojoba Oil, 4 fl oz" },
+      { href: "/product/fractionated-coconut-oil-16oz", label: "Handcraft Blends Fractionated Coconut Oil, 16 fl oz" },
+      { href: "/guides", label: "All beauty guides" },
+    ],
+  },
 };
 
 export default function GuideDetail({ params }: { params: { slug: string } }) {
@@ -1319,6 +1566,20 @@ export default function GuideDetail({ params }: { params: { slug: string } }) {
                     ))}
                   </tbody>
                 </table>
+              )}
+              {b.photo && (
+                <figure style={{ margin: "18px 0 6px" }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={b.photo.src}
+                    alt={b.photo.alt}
+                    loading="lazy"
+                    style={{ borderRadius: 14, width: "100%", height: "auto", display: "block" }}
+                  />
+                  {b.photo.legende && (
+                    <figcaption style={{ color: "var(--muted)", fontSize: "0.86rem", marginTop: 6 }}>{b.photo.legende}</figcaption>
+                  )}
+                </figure>
               )}
             </section>
             {c.ctaApresBloc === i && encart && (

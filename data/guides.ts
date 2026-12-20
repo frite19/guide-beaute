@@ -259,4 +259,15 @@ export const GUIDES: Guide[] = [
       "micellar-makeup-remover-wipes",
     ],
   },
+  {
+    slug: "essential-oils-for-body-care",
+    type: "guide",
+    titre: "Essential Oils for Body Care: Dilution & 5 Blends",
+    description: "How many drops go into 50 ml of carrier, which carrier to pick, which oils to keep out of the sun, and five after-shower blends from a 2002 French book on essential oils.",
+    image: "/images/guides/essential-oils-body-care.jpg",
+    imageAlt: "An unlabeled amber glass bottle of golden body oil on a cream linen towel with a sprig of dried lavender and a folded waffle towel (illustrative photo)",
+    majLe: "2026-12-20",
+    lectureMin: 11,
+    produitsLies: ["ceramide-moisturizing-cream", "cliganic-jojoba-oil-4oz", "fractionated-coconut-oil-16oz"],
+  },
 ];
