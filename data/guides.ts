@@ -170,7 +170,7 @@ export const GUIDES: Guide[] = [
     titre: "Body Glow Oil: What It Is and How to Use It Without Looking Greasy",
     description: "Glow oil is a finish, not a moisturizer. The difference with shimmer oil, how much to use, where to put it, and the two mistakes that make it look greasy.",
     image: "/images/guides/body-glow-oil.jpg",
-    imageAlt: "A leg with a satin sheen next to an amber bottle of body oil in warm daylight",
+    imageAlt: "A glass dish of golden body oil on a sunlit travertine surface, with a glass dropper lying beside it (illustrative photo)",
     majLe: "2026-11-01",
     lectureMin: 6,
     produitsLies: ["raw-shea-butter-16oz", "fractionated-coconut-oil-16oz"],
