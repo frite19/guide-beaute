@@ -1,6 +1,7 @@
-# P78 — Concealer goes after the base — À PUBLIER (20/12)
+# P78 — Concealer goes after the base — PUBLIÉ (20/12)
 
-**Statut :** à publier / programmer le 20/12 (créneau habituel : entre 17 h et 19 h, heure algérienne)
+**Statut :** ✅ publié le 20/12 à 17 h 40 (16:40:26 GMT), confirmé par le flux RSS du tableau makeup (description exacte, tableau `makeup-for-dry-skin-natural-base`) — titre, lien et UTM restent à confirmer sur la page du pin (lien numérique non encore fourni)
+**Flux RSS :** `https://www.pinterest.com/pin/e1_AfqPShyDUU3XVwLEiID4_nXJO5PHMOPS9exYPI-9m0cF6gw7z1zmxg/`
 **Page :** https://guide-beaute.pages.dev/guides/beginner-makeup-routine-5-steps/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P36, le 21/11/2026 (29 jours) — angle différent (P36 : les cinq étapes dans l'ordre ; P78 : l'erreur de l'anticernes, après la base et pas avant)
 **Tableau :** `Makeup for Dry Skin, Natural Base`
