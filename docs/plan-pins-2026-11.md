@@ -261,7 +261,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 
 | Date | Tableau | Destination | Angle |
 |---|---|---|---|
-| 21/12 | corps | `guides/essential-oils-for-body-care` | **P79** — 20 gouttes pour 50 ml, pas une de plus : la règle de dilution et cinq mélanges après-douche · à publier 21/12 (fiche `P79-twenty-drops-not-one-more-a-publier.md`) |
+| 21/12 | corps | `guides/essential-oils-for-body-care` | **P79** — 20 gouttes pour 50 ml, pas une de plus : la règle de dilution et cinq mélanges après-douche · ✅ publié 21/12 à 17 h 17 (16:17 GMT), confirmé par le flux RSS du tableau corps (description exacte, visuel conforme) — titre/lien/UTM/tag à vérifier avec le lien du pin |
 | 22/12 | makeup | `guides/makeup-brush-set-how-many-brushes` | à préparer (proposé) — dernier pin P31 (16/11) |
 | 23/12 | skincare | `product/ceramide-moisturizing-cream` | à préparer (proposé) — dernier pin P45 (24/11) |
 | 24/12 | corps | `comparisons/oil-body-wash-vs-body-wash` | à préparer (proposé) — dernier pin P60 (02/12) |

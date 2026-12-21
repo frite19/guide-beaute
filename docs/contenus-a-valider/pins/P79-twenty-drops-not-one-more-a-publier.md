@@ -1,6 +1,7 @@
-# P79 — Twenty drops per 50 ml. Not one more. — À PUBLIER (21/12)
+# P79 — Twenty drops per 50 ml. Not one more. — PUBLIÉ (21/12)
 
-**Statut :** ⏳ à publier / programmer le lundi 21/12 (créneau habituel 17 h, heure algérienne)
+**Statut :** ✅ publié le 21/12 à 17 h 17 (16:17:41 GMT), confirmé par le flux RSS du tableau corps (description exacte, tableau `body-care-dry-skin`, visuel conforme sur la vignette du flux) — titre, lien, UTM et tag produit restent à confirmer sur la page du pin (lien numérique non encore fourni)
+**Flux RSS :** `https://www.pinterest.com/pin/e1_AfqPShyYWJVrXsXI_1LJquLAaVeGONBPzIOonPYwAPmgFcLQRWD8LA/` · vignette `https://i.pinimg.com/736x/6c/58/96/6c5896842ba327901cced581e7e24d12.jpg`
 **Page :** https://guide-beaute.pages.dev/guides/essential-oils-for-body-care/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** aucun — première utilisation de cette URL (page publiée le 20/12)
 **Tableau :** `Body Care for Dry Skin`
