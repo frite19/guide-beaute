@@ -257,6 +257,20 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | 19/12 | corps | `guides/body-glow-oil` | **P77** — le glow est une finition, pas un hydratant : deux pompes, peau déjà hydratée · ✅ publié 19/12 à 13 h 19 (12:19 GMT) |
 | 20/12 | makeup | `guides/beginner-makeup-routine-5-steps` | **P78** — l'anticernes se met après la base, pas avant : l'ordre des cinq étapes · ✅ publié 20/12 à 17 h 40 (16:40 GMT), confirmé par le flux RSS du tableau makeup (description exacte) — titre/lien à vérifier avec le lien du pin |
 
+### Semaine 21 → 27/12
+
+| Date | Tableau | Destination | Angle |
+|---|---|---|---|
+| 21/12 | corps | `guides/essential-oils-for-body-care` | **P79** — 20 gouttes pour 50 ml, pas une de plus : la règle de dilution et cinq mélanges après-douche · à publier 21/12 (fiche `P79-twenty-drops-not-one-more-a-publier.md`) |
+| 22/12 | makeup | `guides/makeup-brush-set-how-many-brushes` | à préparer (proposé) — dernier pin P31 (16/11) |
+| 23/12 | skincare | `product/ceramide-moisturizing-cream` | à préparer (proposé) — dernier pin P45 (24/11) |
+| 24/12 | corps | `comparisons/oil-body-wash-vs-body-wash` | à préparer (proposé) — dernier pin P60 (02/12) |
+| 25/12 | makeup | `guides/lashes-fall-flat-by-noon` | à préparer (proposé) — dernier pin P59 (01/12) |
+| 26/12 | cheveux | `comparisons/best-hot-air-brush-2026` | à préparer (proposé) — dernier pin P65 (07/12) · **relevé n°5 le 26/12** |
+| 27/12 | makeup | `guides/party-makeup-dry-skin` | à préparer (proposé) — dernier pin P70 (12/12), angle Nouvel An |
+
+**Semaine 21 → 27/12 :** 3 makeup, 2 corps, 1 skincare, 1 cheveux. Aucune URL deux fois dans la semaine. Les destinations du 22 au 27 sont proposées selon l'ancienneté du dernier pin ; chaque fiche est écrite 48 h avant et le point est fait avec Farid.
+
 **Rééquilibrage du 12/12 :** 3 makeup, 2 corps, 1 skincare, 1 cheveux par semaine. Le makeup est le
 seul tableau qui convertit ; le corps garde sa place pour le reach. Aucune page ne reçoit deux pins
 dans la même semaine.
