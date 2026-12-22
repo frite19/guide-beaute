@@ -262,7 +262,7 @@ Une ligne = un pin. La fiche détaillée (image, titre, description, alt, tag pr
 | Date | Tableau | Destination | Angle |
 |---|---|---|---|
 | 21/12 | corps | `guides/essential-oils-for-body-care` | **P79** — 20 gouttes pour 50 ml, pas une de plus : la règle de dilution et cinq mélanges après-douche · ✅ publié 21/12 à 17 h 17 (16:17 GMT), confirmé par le flux RSS du tableau corps (description exacte, visuel conforme) — titre/lien/UTM/tag à vérifier avec le lien du pin |
-| 22/12 | makeup | `guides/makeup-brush-set-how-many-brushes` | **P80** — ne jamais sécher une brosse debout : l'eau dans la virole, la colle se relâche, les poils tombent · à publier 22/12 (fiche `P80-never-dry-a-brush-upright-a-publier.md`) |
+| 22/12 | makeup | `guides/makeup-brush-set-how-many-brushes` | **P80** — ne jamais sécher une brosse debout : l'eau dans la virole, la colle se relâche, les poils tombent · ✅ publié 22/12 à 16 h 59 (15:59 GMT), confirmé par le flux RSS du tableau makeup (description exacte sans les hashtags, visuel conforme) — titre/lien/UTM à vérifier avec le lien du pin |
 | 23/12 | skincare | `product/ceramide-moisturizing-cream` | à préparer (proposé) — dernier pin P45 (24/11) |
 | 24/12 | corps | `comparisons/oil-body-wash-vs-body-wash` | à préparer (proposé) — dernier pin P60 (02/12) |
 | 25/12 | makeup | `guides/lashes-fall-flat-by-noon` | à préparer (proposé) — dernier pin P59 (01/12) |

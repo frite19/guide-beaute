@@ -1,6 +1,7 @@
-# P80 — Never dry a brush upright — À PUBLIER (22/12)
+# P80 — Never dry a brush upright — PUBLIÉ (22/12)
 
-**Statut :** ⏳ à publier / programmer le mardi 22/12 (créneau habituel 17 h, heure algérienne)
+**Statut :** ✅ publié le 22/12 à 16 h 59 (15:59:45 GMT), confirmé par le flux RSS du tableau makeup (description exacte ; les 3 hashtags `#makeupbrushes #brushcleaning #makeuptips` n'apparaissent pas dans le flux ; tableau `makeup-for-dry-skin-natural-base`, visuel conforme sur la vignette du flux) — titre, lien et UTM restent à confirmer sur la page du pin (lien numérique non encore fourni)
+**Flux RSS :** `https://www.pinterest.com/pin/e1_AfqPShw4HnVJqVcPOk-Tl4J96wjcb9p_hmSEvQ0ymKr8BWTHH8NLfw/` · vignette `https://i.pinimg.com/736x/f2/1d/f8/f21df871003d91e93e12483b1f7ccc3f.jpg`
 **Page :** https://guide-beaute.pages.dev/guides/makeup-brush-set-how-many-brushes/ (200, tag présent, aucun prix)
 **Dernier pin vers cette page :** P31, le 19/11/2026 (33 jours) — angle différent (P31 : combien de brosses il faut, quatre pas douze ; P80 : le séchage à plat, jamais debout dans un gobelet)
 **Tableau :** `Makeup for Dry Skin, Natural Base`
